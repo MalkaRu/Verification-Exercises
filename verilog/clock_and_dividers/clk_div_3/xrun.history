@@ -1,0 +1,8 @@
+#e1(01Sep2025:13:44:39): source ./xcelium.d/env.d/env.history.01Sep2025_13_44_39
+s1(01Sep2025:13:44:39):  xrun clk_div_3.v clk_div_3_test.v -gui -access +rwc 
+#e2(01Sep2025:13:45:37): source ./xcelium.d/env.d/env.history.01Sep2025_13_45_37
+s2(01Sep2025:13:45:37):  xrun clk_div_3.v clk_div_3_test.v -gui -access +rwc 
+#e3(01Sep2025:13:47:11): source ./xcelium.d/env.d/env.history.01Sep2025_13_47_11
+s3(01Sep2025:13:47:11):  xrun clk_div_3.v clk_div_3_test.v -gui -access +rwc 
+#e4(02Sep2025:18:51:50): source ./xcelium.d/env.d/env.history.02Sep2025_18_51_50
+s4(02Sep2025:18:51:50):  xrun clk_div_3.v clk_div_3_test.v -gui -access +rwc 

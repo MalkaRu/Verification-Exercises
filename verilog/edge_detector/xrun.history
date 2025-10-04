@@ -1,0 +1,138 @@
+#e1(31Aug2025:13:58:47): source ./xcelium.d/env.d/env.history.31Aug2025_13_58_47
+s1(31Aug2025:13:58:47):  xrun edge_detector.v edge_detector_test.v 
+#e2(31Aug2025:14:01:18): source ./xcelium.d/env.d/env.history.31Aug2025_14_01_18
+s2(31Aug2025:14:01:18):  xrun edge_detector.v edge_detector_test.v 
+#e3(31Aug2025:14:08:44): source ./xcelium.d/env.d/env.history.31Aug2025_14_08_44
+s3(31Aug2025:14:08:44):  xrun edge_detector.v edge_detector_test.v 
+#e4(31Aug2025:14:11:49): source ./xcelium.d/env.d/env.history.31Aug2025_14_11_49
+s4(31Aug2025:14:11:49):  xrun edge_detector.v edge_detector_test.v 
+#e5(31Aug2025:14:21:52): source ./xcelium.d/env.d/env.history.31Aug2025_14_21_52
+s5(31Aug2025:14:21:52):  xrun edge_detector.v edge_detector_test.v 
+#e6(31Aug2025:14:22:22): source ./xcelium.d/env.d/env.history.31Aug2025_14_22_22
+s6(31Aug2025:14:22:22):  xrun edge_detector.v edge_detector_test.v 
+#e7(31Aug2025:14:22:29): source ./xcelium.d/env.d/env.history.31Aug2025_14_22_29
+s7(31Aug2025:14:22:29):  xrun edge_detector.v edge_detector_test.v 
+#e8(31Aug2025:14:24:11): source ./xcelium.d/env.d/env.history.31Aug2025_14_24_11
+s8(31Aug2025:14:24:11):  xrun edge_detector.v edge_detector_test.v 
+#e9(31Aug2025:14:29:43): source ./xcelium.d/env.d/env.history.31Aug2025_14_29_43
+s9(31Aug2025:14:29:43):  xrun edge_detector.v edge_detector_test.v 
+#e10(31Aug2025:14:31:31): source ./xcelium.d/env.d/env.history.31Aug2025_14_31_31
+s10(31Aug2025:14:31:31):  xrun edge_detector.v edge_detector_test.v 
+#e11(31Aug2025:15:14:26): source ./xcelium.d/env.d/env.history.31Aug2025_15_14_26
+s11(31Aug2025:15:14:26):  xrun edge_detector.v edge_detector_test.v 
+#e12(31Aug2025:15:15:52): source ./xcelium.d/env.d/env.history.31Aug2025_15_15_52
+s12(31Aug2025:15:15:52):  xrun edge_detector.v edge_detector_test.v 
+#e13(31Aug2025:15:23:40): source ./xcelium.d/env.d/env.history.31Aug2025_15_23_40
+s13(31Aug2025:15:23:40):  xrun edge_detector.v edge_detector_test.v 
+#e14(31Aug2025:16:07:51): source ./xcelium.d/env.d/env.history.31Aug2025_16_07_51
+s14(31Aug2025:16:07:51):  xrun edge_detector.v edge_detector_test.v 
+#e15(31Aug2025:16:12:34): source ./xcelium.d/env.d/env.history.31Aug2025_16_12_34
+s15(31Aug2025:16:12:34):  xrun edge_detector.v edge_detector_test.v 
+#e16(31Aug2025:16:12:57): source ./xcelium.d/env.d/env.history.31Aug2025_16_12_57
+s16(31Aug2025:16:12:57):  xrun edge_detector.v edge_detector_test.v 
+#e17(31Aug2025:16:13:47): source ./xcelium.d/env.d/env.history.31Aug2025_16_13_47
+s17(31Aug2025:16:13:47):  xrun edge_detector.v edge_detector_test.v 
+#e18(31Aug2025:16:15:09): source ./xcelium.d/env.d/env.history.31Aug2025_16_15_09
+s18(31Aug2025:16:15:09):  xrun edge_detector.v edge_detector_test.v 
+#e19(31Aug2025:16:15:35): source ./xcelium.d/env.d/env.history.31Aug2025_16_15_35
+s19(31Aug2025:16:15:35):  xrun edge_detector.v edge_detector_test.v 
+#e20(31Aug2025:16:16:10): source ./xcelium.d/env.d/env.history.31Aug2025_16_16_10
+s20(31Aug2025:16:16:10):  xrun edge_detector.v edge_detector_test.v 
+#e21(31Aug2025:16:52:08): source ./xcelium.d/env.d/env.history.31Aug2025_16_52_08
+s21(31Aug2025:16:52:08):  xrun edge_detector.v edge_detector_test.v -gui -access +rwc 
+#e22(31Aug2025:17:22:39): source ./xcelium.d/env.d/env.history.31Aug2025_17_22_39
+s22(31Aug2025:17:22:39):  xrun edge_detector.v edge_detector_test.v -gui -access +rwc "-s " 
+#e23(31Aug2025:17:32:25): source ./xcelium.d/env.d/env.history.31Aug2025_17_32_25
+s23(31Aug2025:17:32:25):  xrun edge_detector.v edge_detector_test.v -gui -access +rwc -s 
+#e24(31Aug2025:17:34:21): source ./xcelium.d/env.d/env.history.31Aug2025_17_34_21
+s24(31Aug2025:17:34:21):  xrun edge_detector.v edge_detector_test.v -gui -access +rwc -s 
+#e25(31Aug2025:17:34:53): source ./xcelium.d/env.d/env.history.31Aug2025_17_34_53
+s25(31Aug2025:17:34:53):  xrun edge_detector.v edge_detector_test.v -gui -access +rwc 
+#e26(31Aug2025:17:35:20): source ./xcelium.d/env.d/env.history.31Aug2025_17_35_20
+s26(31Aug2025:17:35:20):  xrun edge_detector.v edge_detector_test.v -gui -access +rwc 
+#e27(31Aug2025:18:05:39): source ./xcelium.d/env.d/env.history.31Aug2025_18_05_39
+s27(31Aug2025:18:05:39):  xrun edge_detector.v edge_detector_test.v -gui -access +rwc 
+#e28(01Sep2025:06:25:46): source ./xcelium.d/env.d/env.history.01Sep2025_06_25_46
+s28(01Sep2025:06:25:46):  xrun edge_detector.v edge_detector_test.v -gui -access +rwc "-s " 
+#e29(01Sep2025:06:28:13): source ./xcelium.d/env.d/env.history.01Sep2025_06_28_13
+s29(01Sep2025:06:28:13):  xrun edge_detector.v edge_detector_test.v -gui -access +rwc -s 
+#e30(01Sep2025:06:29:14): source ./xcelium.d/env.d/env.history.01Sep2025_06_29_14
+s30(01Sep2025:06:29:14):  xrun edge_detector.v edge_detector_test.v -gui -access +rwc 
+#e31(01Sep2025:06:31:50): source ./xcelium.d/env.d/env.history.01Sep2025_06_31_50
+s31(01Sep2025:06:31:50):  xrun edge_detector.v edge_detector_test.v -gui -access +rwc "-s " 
+#e32(01Sep2025:06:33:14): source ./xcelium.d/env.d/env.history.01Sep2025_06_33_14
+s32(01Sep2025:06:33:14):  xrun edge_detector.v edge_detector_test.v -gui -access +rwc -s 
+#e33(01Sep2025:06:34:10): source ./xcelium.d/env.d/env.history.01Sep2025_06_34_10
+s33(01Sep2025:06:34:10):  xrun edge_detector.v edge_detector_test.v -gui -access +rwc -s 
+#e34(01Sep2025:06:36:22): source ./xcelium.d/env.d/env.history.01Sep2025_06_36_22
+s34(01Sep2025:06:36:22):  xrun edge_detector.v edge_detector_test.v -gui -access +rwc -s 
+#e35(01Sep2025:06:37:12): source ./xcelium.d/env.d/env.history.01Sep2025_06_37_12
+s35(01Sep2025:06:37:12):  xrun edge_detector.v edge_detector_test.v -gui -access +rwc -s 
+#e36(01Sep2025:06:37:52): source ./xcelium.d/env.d/env.history.01Sep2025_06_37_52
+s36(01Sep2025:06:37:52):  xrun edge_detector.v edge_detector_test.v -gui -access +rwc -s 
+#e37(01Sep2025:06:39:51): source ./xcelium.d/env.d/env.history.01Sep2025_06_39_51
+s37(01Sep2025:06:39:51):  xrun edge_detector.v edge_detector_test.v -gui -access +rwc -s 
+#e38(01Sep2025:06:40:37): source ./xcelium.d/env.d/env.history.01Sep2025_06_40_37
+s38(01Sep2025:06:40:37):  xrun edge_detector.v edge_detector_test.v -gui -access +rwc -s 
+#e39(01Sep2025:06:42:02): source ./xcelium.d/env.d/env.history.01Sep2025_06_42_02
+s39(01Sep2025:06:42:02):  xrun edge_detector.v edge_detector_test.v -gui -access +rwc -s 
+#e40(01Sep2025:06:42:43): source ./xcelium.d/env.d/env.history.01Sep2025_06_42_43
+s40(01Sep2025:06:42:43):  xrun edge_detector.v edge_detector_test.v -gui -access +rwc -s 
+#e41(01Sep2025:06:44:21): source ./xcelium.d/env.d/env.history.01Sep2025_06_44_21
+s41(01Sep2025:06:44:21):  xrun edge_detector.v edge_detector_test.v -gui -access +rwc -s 
+#e42(01Sep2025:06:50:39): source ./xcelium.d/env.d/env.history.01Sep2025_06_50_39
+s42(01Sep2025:06:50:39):  xrun edge_detector.v edge_detector_test.v -gui -access +rwc -s 
+#e43(01Sep2025:06:51:36): source ./xcelium.d/env.d/env.history.01Sep2025_06_51_36
+s43(01Sep2025:06:51:36):  xrun edge_detector.v edge_detector_test.v -gui -access +rwc -s 
+#e44(01Sep2025:06:52:57): source ./xcelium.d/env.d/env.history.01Sep2025_06_52_57
+s44(01Sep2025:06:52:57):  xrun edge_detector.v edge_detector_test.v -gui -access +rwc -s 
+#e45(01Sep2025:07:01:30): source ./xcelium.d/env.d/env.history.01Sep2025_07_01_30
+s45(01Sep2025:07:01:30):  xrun edge_detector.v edge_detector_test.v -gui -access +rwc -s 
+#e46(01Sep2025:07:03:30): source ./xcelium.d/env.d/env.history.01Sep2025_07_03_30
+s46(01Sep2025:07:03:30):  xrun edge_detector.v edge_detector_test.v -gui -access +rwc -s 
+#e47(01Sep2025:07:03:59): source ./xcelium.d/env.d/env.history.01Sep2025_07_03_59
+s47(01Sep2025:07:03:59):  xrun edge_detector.v edge_detector_test.v -gui -access +rwc -s 
+#e48(01Sep2025:07:06:19): source ./xcelium.d/env.d/env.history.01Sep2025_07_06_19
+s48(01Sep2025:07:06:19):  xrun edge_detector.v edge_detector_test.v -gui -access +rwc -s 
+#e49(01Sep2025:07:08:25): source ./xcelium.d/env.d/env.history.01Sep2025_07_08_25
+s49(01Sep2025:07:08:25):  xrun edge_detector.v edge_detector_test.v -gui -access +rwc -s 
+#e50(01Sep2025:07:09:37): source ./xcelium.d/env.d/env.history.01Sep2025_07_09_37
+s50(01Sep2025:07:09:37):  xrun edge_detector.v edge_detector_test.v -gui -access +rwc -s 
+#e51(01Sep2025:07:13:52): source ./xcelium.d/env.d/env.history.01Sep2025_07_13_52
+s51(01Sep2025:07:13:52):  xrun edge_detector.v edge_detector_test.v -gui -access +rwc -s 
+#e52(01Sep2025:07:21:19): source ./xcelium.d/env.d/env.history.01Sep2025_07_21_19
+s52(01Sep2025:07:21:19):  xrun edge_detector.v edge_detector_test.v -gui -access +rwc -s 
+#e53(01Sep2025:07:28:49): source ./xcelium.d/env.d/env.history.01Sep2025_07_28_49
+s53(01Sep2025:07:28:49):  xrun edge_detector.v edge_detector_test.v -gui -access +rwc -s 
+#e54(01Sep2025:07:29:59): source ./xcelium.d/env.d/env.history.01Sep2025_07_29_59
+s54(01Sep2025:07:29:59):  xrun edge_detector.v edge_detector_test.v -gui -access +rwc -s 
+#e55(01Sep2025:07:42:28): source ./xcelium.d/env.d/env.history.01Sep2025_07_42_28
+s55(01Sep2025:07:42:28):  xrun edge_detector.v edge_detector_test.v -gui -access +rwc -s 
+#e56(01Sep2025:07:43:18): source ./xcelium.d/env.d/env.history.01Sep2025_07_43_18
+s56(01Sep2025:07:43:18):  xrun edge_detector.v edge_detector_test.v -gui -access +rwc -s 
+#e57(01Sep2025:07:52:00): source ./xcelium.d/env.d/env.history.01Sep2025_07_52_00
+s57(01Sep2025:07:52:00):  xrun edge_detector.v edge_detector_test.v -gui -access +rwc 
+#e58(01Sep2025:07:56:22): source ./xcelium.d/env.d/env.history.01Sep2025_07_56_22
+s58(01Sep2025:07:56:22):  xrun edge_detector.v edge_detector_test.v -gui -access +rwc "-s " 
+#e59(01Sep2025:07:58:09): source ./xcelium.d/env.d/env.history.01Sep2025_07_58_09
+s59(01Sep2025:07:58:09):  xrun edge_detector.v edge_detector_test.v -gui -access +rwc 
+#e60(01Sep2025:07:58:26): source ./xcelium.d/env.d/env.history.01Sep2025_07_58_26
+s60(01Sep2025:07:58:26):  xrun edge_detector.v edge_detector_test.v -gui -access +rwc 
+#e61(01Sep2025:07:59:34): source ./xcelium.d/env.d/env.history.01Sep2025_07_59_34
+s61(01Sep2025:07:59:34):  xrun edge_detector.v edge_detector_test.v -gui -access +rwc 
+#e62(01Sep2025:08:00:02): source ./xcelium.d/env.d/env.history.01Sep2025_08_00_02
+s62(01Sep2025:08:00:02):  xrun edge_detector.v edge_detector_test.v -gui -access +rwc 
+#e63(01Sep2025:09:22:05): source ./xcelium.d/env.d/env.history.01Sep2025_09_22_05
+s63(01Sep2025:09:22:05):  xrun edge_detector.v edge_detector_test.v -gui -access +rwc "-s " 
+#e64(01Sep2025:09:22:42): source ./xcelium.d/env.d/env.history.01Sep2025_09_22_42
+s64(01Sep2025:09:22:42):  xrun edge_detector.v edge_detector_test.v -gui -access +rwc -s 
+#e65(01Sep2025:15:56:25): source ./xcelium.d/env.d/env.history.01Sep2025_15_56_25
+s65(01Sep2025:15:56:25):  xrun edge_detector.v edge_detector_test.v -gui -access +rwc 
+#e66(01Sep2025:15:58:43): source ./xcelium.d/env.d/env.history.01Sep2025_15_58_43
+s66(01Sep2025:15:58:43):  xrun edge_detector.v edge_detector_test.v -gui -access +rwc "-s " 
+#e67(01Sep2025:20:15:14): source ./xcelium.d/env.d/env.history.01Sep2025_20_15_14
+s67(01Sep2025:20:15:14):  xrun edge_detector.v edge_detector_test.v -gui -access +rwc 
+#e68(01Sep2025:20:29:00): source ./xcelium.d/env.d/env.history.01Sep2025_20_29_00
+s68(01Sep2025:20:29:00):  xrun edge_detector.v edge_detector_test.v 
+#e69(01Sep2025:20:29:12): source ./xcelium.d/env.d/env.history.01Sep2025_20_29_12
+s69(01Sep2025:20:29:12):  xrun edge_detector.v edge_detector_test.v -gui -access +rwc 

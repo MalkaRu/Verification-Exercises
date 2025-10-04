@@ -1,0 +1,116 @@
+xrun(64): 24.09-s011: (c) Copyright 1995-2025 Cadence Design Systems, Inc.
+TOOL:	xrun(64)	24.09-s011: Started on Sep 21, 2025 at 11:04:44 UTC
+xrun
+	parallel_intf.sv
+	clk_gen.sv
+	rst_gen.sv
+	parallel_to_serial.sv
+	parallel_test.sv
+	-gui
+	-access +rwc
+xmsim: *W,NOMTDGUI: Multi-Threaded Dumping is disabled for interactive debug mode.
+SVSEED default: 1
+
+-------------------------------------
+Relinquished control to SimVision...
+xcelium> 
+xcelium> source /tools/cadence/XCELIUM/24.09.011/tools/xcelium/files/xmsimrc
+xcelium> database -open waves -into waves.shm -default
+Created default SHM database waves
+xcelium> probe -create -shm tb.clk tb.d tb.gen tb.m_driver tb.m_dut tb.ok tb.rst tb.sb -depth 2 -all
+Created probe 1
+xcelium> run
+stop -create -name Randomize -randomize
+Created stop Randomize
+
+Timeout – simulation finished
+god 0
+god 0
+god 1
+god 0
+god 0
+god 1
+god 0
+god 0
+god 0
+god 1
+god 0
+god 1
+god 1
+god 0
+god 1
+god 1
+god 0
+god 1
+god 1
+god 0
+god 1
+god 1
+god 1
+god 0
+god 1
+god 1
+god 1
+god 1
+god 0
+god 0
+god 1
+god 0
+god 1
+god 1
+god 1
+god 0
+god 0
+god 1
+god 0
+god 0
+god 1
+god 1
+god 1
+god 1
+god 1
+god 0
+god 1
+god 1
+god 1
+god 1
+god 0
+god 0
+god 0
+god 0
+god 1
+god 1
+god 1
+god 0
+god 0
+god 1
+god 1
+god 1
+god 1
+god 1
+god 0
+god 0
+god 0
+god 1
+god 0
+god 0
+god 0
+god 0
+god 0
+god 0
+god 0
+god 0
+god 1
+god 0
+god 1
+god 0
+
+
+TEST PASS
+
+
+Simulation complete via $finish(1) at time 5 US + 0
+./parallel_test.sv:51               $finish;
+xcelium> ^C
+xcelium> exit
+TOOL:	xrun(64)	24.09-s011: Exiting on Sep 21, 2025 at 11:10:09 UTC  (total: 00:05:25)

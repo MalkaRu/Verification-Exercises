@@ -1,0 +1,92 @@
+*** Message Type: info ***
+When: Tue Sep 02 07:20:00 PM UTC 2025
+SimVision started.
+Version: TOOL:  simvision(64)   24.09-s011
+User: malkaru
+Host: ip-10-20-159-128.il-central-1.compute.internal
+Platform: Linux/x86_64/4.18.0-553.63.1.el8_10.x86_64
+Started: Tue Sep 02 07:20:00 PM UTC 2025
+Command: /tools/cadence/XCELIUM/24.09.011/tools.lnx86/simvision/bin/64bit/simvision.exe -connect dc:ip-10-20-159-128.il-central-1.compute.internal:46103 -64BIT -nocopyright
+Work Directory: /data/home/malkaru/Documents/serial_to_parallel
+ 
+*** Message Type: info ***
+When: Tue Sep 02 07:20:02 PM UTC 2025
+Create browser window: "Design Browser 1"
+ 
+*** Message Type: info ***
+When: Tue Sep 02 07:20:03 PM UTC 2025
+Create console window: "Console"
+ 
+*** Message Type: info ***
+When: Tue Sep 02 07:20:04 PM UTC 2025
+Connect to Simulator
+      Design: worklib.serial_and_parallel_test:v
+   Languages: verilog
+   Simulator: XM-Sim
+     Version: TOOL: xmsim(64)       24.09-s011
+        User: malkaru
+        Host: ip-10-20-159-128.il-central-1.compute.internal
+Time Started: Tue Sep 02 07:19:58 PM UTC 2025
+  Process ID: 71445
+   Directory: /data/home/malkaru/Documents/serial_to_parallel
+     Command: xrun serial_to_parallel.v parallel_to_serial.v serial_and_parallel_test.v -gui -access +rwc
+
+ 
+*** Message Type: info ***
+When: Tue Sep 02 07:20:05 PM UTC 2025
+Create utility window: "Properties"
+ 
+*** Message Type: info ***
+When: Tue Sep 02 07:21:37 PM UTC 2025
+Create waveform window: "Waveform 1"
+ 
+*** Message Type: info ***
+When: Tue Sep 02 07:24:39 PM UTC 2025
+Delete browser window: "Design Browser 1"
+ 
+*** Message Type: info ***
+When: Tue Sep 02 07:24:42 PM UTC 2025
+Exit XM-Sim: user
+      Design: worklib.serial_and_parallel_test:v
+   Languages: verilog
+   Simulator: XM-Sim
+     Version: TOOL: xmsim(64)       24.09-s011
+        User: malkaru
+        Host: ip-10-20-159-128.il-central-1.compute.internal
+Time Started: Tue Sep 02 07:19:58 PM UTC 2025
+  Process ID: 71445
+   Directory: /data/home/malkaru/Documents/serial_to_parallel
+     Command: xrun serial_to_parallel.v parallel_to_serial.v serial_and_parallel_test.v -gui -access +rwc
+
+ 
+*** Message Type: error ***
+When: Tue Sep 02 07:24:42 PM UTC 2025
+XM-Sim Crashed:
+      Design: worklib.serial_and_parallel_test:v
+   Languages: verilog
+   Simulator: XM-Sim
+     Version: TOOL: xmsim(64)       24.09-s011
+        User: malkaru
+        Host: ip-10-20-159-128.il-central-1.compute.internal
+Time Started: Tue Sep 02 07:19:58 PM UTC 2025
+  Process ID: 71445
+   Directory: /data/home/malkaru/Documents/serial_to_parallel
+     Command: xrun serial_to_parallel.v parallel_to_serial.v serial_and_parallel_test.v -gui -access +rwc
+      Design: worklib.serial_and_parallel_test:v
+   Languages: verilog
+   Simulator: XM-Sim
+     Version: TOOL: xmsim(64)       24.09-s011
+        User: malkaru
+        Host: ip-10-20-159-128.il-central-1.compute.internal
+Time Started: Tue Sep 02 07:19:58 PM UTC 2025
+  Process ID: 71445
+   Directory: /data/home/malkaru/Documents/serial_to_parallel
+     Command: xrun serial_to_parallel.v parallel_to_serial.v serial_and_parallel_test.v -gui -access +rwc
+
+Outstanding STRAP Requests:
+        strap::report enable out
+ 
+*** Message Type: info ***
+When: Tue Sep 02 07:24:44 PM UTC 2025
+SimVision Exit.
+ 

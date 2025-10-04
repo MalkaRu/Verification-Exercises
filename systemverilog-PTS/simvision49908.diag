@@ -1,0 +1,216 @@
+*** Message Type: info ***
+When: Thu Sep 18 11:13:54 AM UTC 2025
+SimVision started.
+Version: TOOL:  simvision(64)   24.09-s011
+User: malkaru
+Host: ip-10-20-161-189.il-central-1.compute.internal
+Platform: Linux/x86_64/4.18.0-553.63.1.el8_10.x86_64
+Started: Thu Sep 18 11:13:54 AM UTC 2025
+Command: /tools/cadence/XCELIUM/24.09.011/tools.lnx86/simvision/bin/64bit/simvision.exe -connect dc:ip-10-20-161-189.il-central-1.compute.internal:49263 -64BIT -nocopyright
+Work Directory: /data/home/malkaru/Documents/systemverilog/pts
+ 
+*** Message Type: info ***
+When: Thu Sep 18 11:13:55 AM UTC 2025
+Create browser window: "Design Browser 1"
+ 
+*** Message Type: info ***
+When: Thu Sep 18 11:13:57 AM UTC 2025
+Create console window: "Console"
+ 
+*** Message Type: info ***
+When: Thu Sep 18 11:13:59 AM UTC 2025
+Connect to Simulator
+      Design: worklib.tb:sv
+   Languages: verilog
+   Simulator: XM-Sim
+     Version: TOOL:      xmsim(64)       24.09-s011
+        User: malkaru
+        Host: ip-10-20-161-189.il-central-1.compute.internal
+Time Started: Thu Sep 18 11:11:41 AM UTC 2025
+  Process ID: 49784
+   Directory: /data/home/malkaru/Documents/systemverilog/pts
+     Command: xrun parallel_intf.sv clk_gen.sv rst_gen.sv parallel_to_serial.sv parallel_test.sv -gui -access +rwc
+
+ 
+*** Message Type: info ***
+When: Thu Sep 18 11:14:00 AM UTC 2025
+Create utility window: "Properties"
+ 
+*** Message Type: info ***
+When: Thu Sep 18 11:14:08 AM UTC 2025
+Create waveform window: "Waveform 1"
+ 
+*** Message Type: info ***
+When: Thu Sep 18 05:49:46 PM UTC 2025
+Exit XM-Sim: user
+      Design: worklib.tb:sv
+   Languages: verilog
+   Simulator: XM-Sim
+     Version: TOOL:      xmsim(64)       24.09-s011
+        User: malkaru
+        Host: ip-10-20-161-189.il-central-1.compute.internal
+Time Started: Thu Sep 18 11:11:41 AM UTC 2025
+  Process ID: 49784
+   Directory: /data/home/malkaru/Documents/systemverilog/pts
+     Command: xrun parallel_intf.sv clk_gen.sv rst_gen.sv parallel_to_serial.sv parallel_test.sv -gui -access +rwc
+
+ 
+*** Message Type: info ***
+When: Thu Sep 18 05:49:49 PM UTC 2025
+Create source window: "Source Browser 1"
+ 
+*** Message Type: info ***
+When: Thu Sep 18 05:50:39 PM UTC 2025
+Delete source window: "Source Browser 1"
+ 
+*** Message Type: info ***
+When: Thu Sep 18 05:50:48 PM UTC 2025
+Create source window: "Source Browser 2"
+ 
+*** Message Type: info ***
+When: Thu Sep 18 05:50:52 PM UTC 2025
+Delete source window: "Source Browser 2"
+ 
+*** Message Type: info ***
+When: Thu Sep 18 05:51:37 PM UTC 2025
+Create source window: "Source Browser 3"
+ 
+*** Message Type: info ***
+When: Thu Sep 18 05:52:06 PM UTC 2025
+Delete source window: "Source Browser 3"
+ 
+*** Message Type: info ***
+When: Thu Sep 18 05:55:43 PM UTC 2025
+Exit XM-Sim: user
+      Design: worklib.tb:sv
+   Languages: verilog
+   Simulator: XM-Sim
+     Version: TOOL:      xmsim(64)       24.09-s011
+        User: malkaru
+        Host: ip-10-20-161-189.il-central-1.compute.internal
+Time Started: Thu Sep 18 05:52:32 PM UTC 2025
+  Process ID: 53305
+   Directory: /data/home/malkaru/Documents/systemverilog/pts
+     Command: xrun parallel_intf.sv clk_gen.sv rst_gen.sv parallel_to_serial.sv parallel_test.sv -gui -access +rwc -s
+
+ 
+*** Message Type: info ***
+When: Thu Sep 18 05:55:47 PM UTC 2025
+Create source window: "Source Browser 4"
+ 
+*** Message Type: info ***
+When: Thu Sep 18 05:55:52 PM UTC 2025
+Delete source window: "Source Browser 4"
+ 
+*** Message Type: info ***
+When: Thu Sep 18 05:56:17 PM UTC 2025
+Create source window: "Source Browser 5"
+ 
+*** Message Type: info ***
+When: Thu Sep 18 05:56:25 PM UTC 2025
+Delete source window: "Source Browser 5"
+ 
+*** Message Type: info ***
+When: Thu Sep 18 05:56:42 PM UTC 2025
+Create source window: "Source Browser 6"
+ 
+*** Message Type: info ***
+When: Thu Sep 18 05:56:52 PM UTC 2025
+Delete source window: "Source Browser 6"
+ 
+*** Message Type: info ***
+When: Thu Sep 18 06:39:02 PM UTC 2025
+Create source window: "Source Browser 7"
+ 
+*** Message Type: error ***
+When: Thu Sep 18 06:39:03 PM UTC 2025
+line not found "-1"
+    while executing
+"$itk_component(src) attribute remove *bold lines:1.0 lines:[buffer linesdata linecount].end"
+    (object "::.srcBrowser6" method "::SrcBrowser::_setupScope" body line 17)
+    invoked from within
+"_setupScope $srcBuf $modH $_chunks $scopeH $objectH $domainH"
+    (object "::.srcBrowser6" method "::SrcBrowser::_show" body line 442)
+    invoked from within
+"_show -scope $scopeH -line $lineNum -top 1 -file $file"
+    (object "::.srcBrowser6" method "::SrcBrowser::addDacPointers" body line 344)
+    invoked from within
+"addDacPointers $dacH"
+    (object "::.srcBrowser6" method "::SrcBrowser::_doGotoDefinition" body line 20)
+    invoked from within
+"_doGotoDefinition $dacH"
+    ("driver" arm line 28)
+    invoked from within
+"switch -- $direction {
+     driver - load {
+            set jumpEdge 0
+         if {$direction == "driver"} {
+              set jumpEdge 1
+     }
+      set tsSbr [sidebar access ..."
+    (object "::.srcBrowser6" method "::SrcBrowser::traceSignal" body line 3)
+    invoked from within
+"$srcb traceSignal driver $traceH"
+    (object "::windows" method "::Windows::showsource" body line 74)
+    invoked from within
+"# Compiled -- no source code available
+error "called a copy of a compiled script""
+    (procedure "util::doCause" line 1)
+    invoked from within
+"util::doCause $hndl -time $time -marker $itk_option(-markerprimary)"
+    (object "::.waveWindow0" method "::WaveWindow::_doGotoCause" body line 54)
+    invoked from within
+"_doGotoCause $cnode"
+    ("@goto-cause" arm line 2)
+    invoked from within
+"switch -glob -- $dclickpref {
+        @no-action {
+               # Do nothing
+       }
+            @goto-cause {
+                _doGotoCause $cnode
+            }
+           ..."
+    (object "::.waveWindow0" method "::WaveWindow::_moveCursor" body line 337)
+    invoked from within
+"::.waveWindow0 _moveCursor cursor 417 244 -double"
+    (in namespace inscope "::WaveWindow" script line 1)
+    invoked from within
+"namespace inscope ::WaveWindow {::.waveWindow0 _moveCursor cursor 417 244 -double}"
+    (command bound to event)
+ 
+*** Message Type: info ***
+When: Thu Sep 18 06:39:05 PM UTC 2025
+Delete source window: "Source Browser 7"
+ 
+*** Message Type: info ***
+When: Thu Sep 18 06:46:36 PM UTC 2025
+Exit XM-Sim: user
+      Design: worklib.tb:sv
+   Languages: verilog
+   Simulator: XM-Sim
+     Version: TOOL:      xmsim(64)       24.09-s011
+        User: malkaru
+        Host: ip-10-20-161-189.il-central-1.compute.internal
+Time Started: Thu Sep 18 06:33:45 PM UTC 2025
+  Process ID: 54435
+   Directory: /data/home/malkaru/Documents/systemverilog/pts
+     Command: xrun parallel_intf.sv clk_gen.sv rst_gen.sv parallel_to_serial.sv parallel_test.sv -gui -access +rwc -s
+
+ 
+*** Message Type: info ***
+When: Thu Sep 18 06:46:42 PM UTC 2025
+Create source window: "Source Browser 8"
+ 
+*** Message Type: info ***
+When: Thu Sep 18 06:46:52 PM UTC 2025
+Delete source window: "Source Browser 8"
+ 
+*** Message Type: info ***
+When: Thu Sep 18 09:43:49 PM UTC 2025
+Delete waveform window: "Waveform 1"
+ 
+*** Message Type: info ***
+When: Thu Sep 18 09:44:21 PM UTC 2025
+SimVision Exit.
+ 

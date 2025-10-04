@@ -1,0 +1,33 @@
+xrun(64): 24.09-s011: (c) Copyright 1995-2025 Cadence Design Systems, Inc.
+TOOL:	xrun(64)	24.09-s011: Started on Sep 02, 2025 at 18:54:35 UTC
+xrun
+	clk_div_3_50.v
+	clk_div_3_50_test.v
+	-gui
+	-access +rwc
+xmsim: *W,NOMTDGUI: Multi-Threaded Dumping is disabled for interactive debug mode.
+
+-------------------------------------
+Relinquished control to SimVision...
+xcelium> 
+xcelium> source /tools/cadence/XCELIUM/24.09.011/tools/xcelium/files/xmsimrc
+xcelium> database -open waves -into waves.shm -default
+Created default SHM database waves
+xcelium> probe -create -shm div_by_3_50_test.clk div_by_3_50_test.clk_out div_by_3_50_test.rst
+Created probe 1
+xcelium> run
+At time 10 clk=0,clk_out=x
+At time 20 clk=0,clk_out=0
+At time 30 clk=0,clk_out=1
+At time 40 clk=0,clk_out=1
+At time 50 clk=0,clk_out=0
+At time 60 clk=0,clk_out=1
+At time 70 clk=0,clk_out=1
+At time 80 clk=0,clk_out=0
+At time 90 clk=0,clk_out=1
+TEST PASSED
+Simulation complete via $finish(1) at time 90 NS + 0
+./clk_div_3_50_test.v:43      	$finish;
+xcelium> ^C
+xcelium> exit
+TOOL:	xrun(64)	24.09-s011: Exiting on Sep 02, 2025 at 18:55:42 UTC  (total: 00:01:07)

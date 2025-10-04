@@ -1,0 +1,44 @@
+xrun(64): 24.09-s011: (c) Copyright 1995-2025 Cadence Design Systems, Inc.
+TOOL:	xrun(64)	24.09-s011: Started on Sep 01, 2025 at 20:29:12 UTC
+xrun
+	edge_detector.v
+	edge_detector_test.v
+	-gui
+	-access +rwc
+		Caching library 'worklib' ....... Done
+	Elaborating the design hierarchy:
+	Top level design units:
+		edge_detector_test
+	Building instance overlay tables: .................... Done
+	Building instance specific data structures.
+	Loading native compiled code:     .................... Done
+	Design hierarchy summary:
+		             Instances  Unique
+		Modules:             3       2
+		Registers:           9       7
+		Scalar wires:        8       -
+		Always blocks:       2       1
+		Initial blocks:      2       2
+		Pseudo assignments:  3       -
+		Process Clocks:      2       2
+	Writing initial simulation snapshot: worklib.edge_detector_test:v
+xmsim: *W,NOMTDGUI: Multi-Threaded Dumping is disabled for interactive debug mode.
+
+-------------------------------------
+Relinquished control to SimVision...
+xcelium> 
+xcelium> source /tools/cadence/XCELIUM/24.09.011/tools/xcelium/files/xmsimrc
+xcelium> database -open waves -into waves.shm -default
+Created default SHM database waves
+xcelium> probe -create -shm edge_detector_test.clk edge_detector_test.data_in edge_detector_test.edge_detect_neg edge_detector_test.edge_detect_pos edge_detector_test.rst
+Created probe 1
+xcelium> run
+At time 21 data_in=0,edge_pos=0,edge_neg=0
+At time 31 data_in=1,edge_pos=1,edge_neg=0
+At time 41 data_in=1,edge_pos=0,edge_neg=0
+At time 51 data_in=0,edge_pos=0,edge_neg=1
+At time 61 data_in=0,edge_pos=0,edge_neg=0
+TEST PASSED
+Simulation complete via $finish(1) at time 61 NS + 0
+./edge_detector_test.v:66      $finish;
+xcelium> TOOL:	xrun(64)	24.09-s011: Exiting on Sep 01, 2025 at 20:53:48 UTC  (total: 00:24:36)

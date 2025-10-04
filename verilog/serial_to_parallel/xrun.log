@@ -1,0 +1,67 @@
+xrun(64): 24.09-s011: (c) Copyright 1995-2025 Cadence Design Systems, Inc.
+TOOL:	xrun(64)	24.09-s011: Started on Sep 03, 2025 at 14:00:42 UTC
+xrun
+	serial_to_parallel.v
+	parallel_to_serial.v
+	serial_and_parallel_test.v
+	-gui
+	-access +rwc
+	-s
+xrun: *W,WKWTLK: Waiting for a Exclusive lock on file '/data/home/malkaru/Documents/serial_to_parallel/xcelium.d/run.lnx8664.24.09.d/.xmrun.lock'. pid:53242.
+
+Additional info:
+TOOL:	xrun(64)	24.09-s011 (CL: 788015 ), ip-10-20-106-122.il-central-1.compute.internal, Linux 4.18.0-553.63.1.el8_10.x86_64 #1 SMP Thu Jul 24 1file: serial_and_paralle		Caching library 'worklib' ....... Done
+	Elaborating the design hierarchy:
+	Top level design units:
+		serial_and_parallel_test
+	Building instance overlay tables: .................... Done
+	Generating native compiled code:
+		worklib.serial_and_parallel_test:v <0x79f0eaa1>
+			streams:   8, words: 30638
+	Building instance specific data structures.
+	Loading native compiled code:     .................... Done
+	Design hierarchy summary:
+		              Instances  Unique
+		Modules:              3       3
+		Registers:           14      14
+		Scalar wires:         7       -
+		Vectored wires:       2       -
+		Always blocks:        2       2
+		Initial blocks:       4       4
+		Cont. assignments:    1       1
+		Pseudo assignments:   5       -
+		Process Clocks:       2       2
+	Writing initial simulation snapshot: worklib.serial_and_parallel_test:v
+xmsim: *W,NOMTDGUI: Multi-Threaded Dumping is disabled for interactive debug mode.
+xcelium> 
+xcelium> source /tools/cadence/XCELIUM/24.09.011/tools/xcelium/files/xmsimrc
+xcelium> 
+-------------------------------------
+Relinquished control to SimVision...
+# Restoring simulation environment...
+xcelium> input -quiet .reinvoke.sim
+xcelium> file delete .reinvoke.sim
+xcelium> run
+parallel_out = 0000000000000000000000000000000000000000000000000000000000001011, serial_out =00000000, data_valid = 0 0
+parallel_out = 0000000000000000000000000000000000000000000000000000000000010101, serial_out =00000000, data_valid = 1 0
+parallel_out = 0000000000000000000000000000000000000000000000000000000000011111, serial_out =00000000, data_valid = 0 0
+parallel_out = 0000000000000000000000000000000000000000000000000000000000101001, serial_out =00000000, data_valid = 0 0
+parallel_out = 0000000000000000000000000000000000000000000000000000000000110011, serial_out =00000000, data_valid = 0 0
+parallel_out = 0000000000000000000000000000000000000000000000000000000000111101, serial_out =00000000, data_valid = 1 0
+parallel_out = 0000000000000000000000000000000000000000000000000000000001000111, serial_out =00000000, data_valid = 1 0
+parallel_out = 0000000000000000000000000000000000000000000000000000000001010001, serial_out =00000000, data_valid = 1 0
+parallel_out = 0000000000000000000000000000000000000000000000000000000001011011, serial_out =11100010, data_valid = 0 1
+parallel_out = 0000000000000000000000000000000000000000000000000000000001100101, serial_out =11100010, data_valid = 0 0
+parallel_out = 0000000000000000000000000000000000000000000000000000000001101111, serial_out =11100010, data_valid = 1 0
+parallel_out = 0000000000000000000000000000000000000000000000000000000001111001, serial_out =11100010, data_valid = 0 0
+parallel_out = 0000000000000000000000000000000000000000000000000000000010000011, serial_out =11100010, data_valid = 0 0
+parallel_out = 0000000000000000000000000000000000000000000000000000000010001101, serial_out =11100010, data_valid = 1 0
+parallel_out = 0000000000000000000000000000000000000000000000000000000010010111, serial_out =11100010, data_valid = 1 0
+parallel_out = 0000000000000000000000000000000000000000000000000000000010100001, serial_out =11100010, data_valid = 1 0
+parallel_out = 0000000000000000000000000000000000000000000000000000000010101011, serial_out =11100100, data_valid = 1 1
+TEST PASSED
+Simulation complete via $finish(1) at time 171 NS + 0
+./serial_and_parallel_test.v:74      	$finish;
+xcelium> ^C
+xcelium> exit
+TOOL:	xrun(64)	24.09-s011: Exiting on Sep 04, 2025 at 07:41:51 UTC  (total: 17:41:09)

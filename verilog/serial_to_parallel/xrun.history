@@ -1,0 +1,460 @@
+#e1(02Sep2025:10:48:14): source ./xcelium.d/env.d/env.history.02Sep2025_10_48_14
+s1(02Sep2025:10:48:14):  xrun serial_to_parallel.v parallel_to_serial.v serial_and_parallel_test.v -gui -access +rwc 
+#e2(02Sep2025:10:49:55): source ./xcelium.d/env.d/env.history.02Sep2025_10_49_55
+s2(02Sep2025:10:49:55):  xrun serial_to_parallel.v parallel_to_serial.v serial_and_parallel_test.v -gui -access +rwc 
+#e3(02Sep2025:10:50:26): source ./xcelium.d/env.d/env.history.02Sep2025_10_50_26
+s3(02Sep2025:10:50:26):  xrun serial_to_parallel.v parallel_to_serial.v serial_and_parallel_test.v -gui -access +rwc 
+#e4(02Sep2025:10:51:37): source ./xcelium.d/env.d/env.history.02Sep2025_10_51_37
+s4(02Sep2025:10:51:37):  xrun serial_to_parallel.v parallel_to_serial.v serial_and_parallel_test.v -gui -access +rwc 
+#e5(02Sep2025:10:52:09): source ./xcelium.d/env.d/env.history.02Sep2025_10_52_09
+s5(02Sep2025:10:52:09):  xrun serial_to_parallel.v parallel_to_serial.v serial_and_parallel_test.v -gui -access +rwc 
+#e6(02Sep2025:10:53:01): source ./xcelium.d/env.d/env.history.02Sep2025_10_53_01
+s6(02Sep2025:10:53:01):  xrun serial_to_parallel.v parallel_to_serial.v serial_and_parallel_test.v -gui -access +rwc 
+#e7(02Sep2025:10:53:38): source ./xcelium.d/env.d/env.history.02Sep2025_10_53_38
+s7(02Sep2025:10:53:38):  xrun serial_to_parallel.v parallel_to_serial.v serial_and_parallel_test.v -gui -access +rwc 
+#e8(02Sep2025:10:54:42): source ./xcelium.d/env.d/env.history.02Sep2025_10_54_42
+s8(02Sep2025:10:54:42):  xrun serial_to_parallel.v parallel_to_serial.v serial_and_parallel_test.v -gui -access +rwc 
+#e9(02Sep2025:10:55:28): source ./xcelium.d/env.d/env.history.02Sep2025_10_55_28
+s9(02Sep2025:10:55:28):  xrun serial_to_parallel.v parallel_to_serial.v serial_and_parallel_test.v -gui -access +rwc 
+#e10(02Sep2025:10:55:48): source ./xcelium.d/env.d/env.history.02Sep2025_10_55_48
+s10(02Sep2025:10:55:48):  xrun serial_to_parallel.v parallel_to_serial.v serial_and_parallel_test.v -gui -access +rwc 
+#e11(02Sep2025:10:57:01): source ./xcelium.d/env.d/env.history.02Sep2025_10_57_01
+s11(02Sep2025:10:57:01):  xrun serial_to_parallel.v parallel_to_serial.v serial_and_parallel_test.v -gui -access +rwc 
+#e12(02Sep2025:10:57:43): source ./xcelium.d/env.d/env.history.02Sep2025_10_57_43
+s12(02Sep2025:10:57:43):  xrun serial_to_parallel.v parallel_to_serial.v serial_and_parallel_test.v -gui -access +rwc 
+#e13(02Sep2025:11:00:08): source ./xcelium.d/env.d/env.history.02Sep2025_11_00_08
+s13(02Sep2025:11:00:08):  xrun serial_to_parallel.v parallel_to_serial.v serial_and_parallel_test.v -gui -access +rwc 
+#e14(02Sep2025:11:00:44): source ./xcelium.d/env.d/env.history.02Sep2025_11_00_44
+s14(02Sep2025:11:00:44):  xrun serial_to_parallel.v parallel_to_serial.v serial_and_parallel_test.v -gui -access +rwc 
+#e15(02Sep2025:11:01:10): source ./xcelium.d/env.d/env.history.02Sep2025_11_01_10
+s15(02Sep2025:11:01:10):  xrun serial_to_parallel.v parallel_to_serial.v serial_and_parallel_test.v -gui -access +rwc 
+#e16(02Sep2025:11:07:35): source ./xcelium.d/env.d/env.history.02Sep2025_11_07_35
+s16(02Sep2025:11:07:35):  xrun serial_to_parallel.v parallel_to_serial.v serial_and_parallel_test.v -gui -access +rwc 
+#e17(02Sep2025:11:10:08): source ./xcelium.d/env.d/env.history.02Sep2025_11_10_08
+s17(02Sep2025:11:10:08):  xrun serial_to_parallel.v parallel_to_serial.v serial_and_parallel_test.v -gui -access +rwc 
+#e18(02Sep2025:11:20:44): source ./xcelium.d/env.d/env.history.02Sep2025_11_20_44
+s18(02Sep2025:11:20:44):  xrun serial_to_parallel.v parallel_to_serial.v serial_and_parallel_test.v -gui -access +rwc "-s " 
+#e19(02Sep2025:11:24:27): source ./xcelium.d/env.d/env.history.02Sep2025_11_24_27
+s19(02Sep2025:11:24:27):  xrun serial_to_parallel.v parallel_to_serial.v serial_and_parallel_test.v -gui -access +rwc -s 
+#e20(02Sep2025:11:26:04): source ./xcelium.d/env.d/env.history.02Sep2025_11_26_04
+s20(02Sep2025:11:26:04):  xrun serial_to_parallel.v parallel_to_serial.v serial_and_parallel_test.v -gui -access +rwc -s 
+#e21(02Sep2025:11:26:56): source ./xcelium.d/env.d/env.history.02Sep2025_11_26_56
+s21(02Sep2025:11:26:56):  xrun serial_to_parallel.v parallel_to_serial.v serial_and_parallel_test.v -gui -access +rwc -s 
+#e22(02Sep2025:11:28:02): source ./xcelium.d/env.d/env.history.02Sep2025_11_28_02
+s22(02Sep2025:11:28:02):  xrun serial_to_parallel.v parallel_to_serial.v serial_and_parallel_test.v -gui -access +rwc -s 
+#e23(02Sep2025:11:32:36): source ./xcelium.d/env.d/env.history.02Sep2025_11_32_36
+s23(02Sep2025:11:32:36):  xrun serial_to_parallel.v parallel_to_serial.v serial_and_parallel_test.v -gui -access +rwc 
+#e24(02Sep2025:11:35:08): source ./xcelium.d/env.d/env.history.02Sep2025_11_35_08
+s24(02Sep2025:11:35:08):  xrun serial_to_parallel.v parallel_to_serial.v serial_and_parallel_test.v -gui -access +rwc "-s " 
+#e25(02Sep2025:11:43:59): source ./xcelium.d/env.d/env.history.02Sep2025_11_43_59
+s25(02Sep2025:11:43:59):  xrun serial_to_parallel.v parallel_to_serial.v serial_and_parallel_test.v -gui -access +rwc -s 
+#e26(02Sep2025:11:46:15): source ./xcelium.d/env.d/env.history.02Sep2025_11_46_15
+s26(02Sep2025:11:46:15):  xrun serial_to_parallel.v parallel_to_serial.v serial_and_parallel_test.v -gui -access +rwc 
+#e27(02Sep2025:12:00:30): source ./xcelium.d/env.d/env.history.02Sep2025_12_00_30
+s27(02Sep2025:12:00:30):  xrun serial_to_parallel.v parallel_to_serial.v serial_and_parallel_test.v 
+#e28(02Sep2025:12:09:13): source ./xcelium.d/env.d/env.history.02Sep2025_12_09_13
+s28(02Sep2025:12:09:13):  xrun serial_to_parallel.v parallel_to_serial.v serial_and_parallel_test.v 
+#e29(02Sep2025:12:11:25): source ./xcelium.d/env.d/env.history.02Sep2025_12_11_25
+s29(02Sep2025:12:11:25):  xrun serial_to_parallel.v parallel_to_serial.v serial_and_parallel_test.v 
+#e30(02Sep2025:12:12:12): source ./xcelium.d/env.d/env.history.02Sep2025_12_12_12
+s30(02Sep2025:12:12:12):  xrun serial_to_parallel.v parallel_to_serial.v serial_and_parallel_test.v 
+#e31(02Sep2025:12:15:54): source ./xcelium.d/env.d/env.history.02Sep2025_12_15_54
+s31(02Sep2025:12:15:54):  xrun serial_to_parallel.v parallel_to_serial.v serial_and_parallel_test.v 
+#e32(02Sep2025:12:16:26): source ./xcelium.d/env.d/env.history.02Sep2025_12_16_26
+s32(02Sep2025:12:16:26):  xrun serial_to_parallel.v parallel_to_serial.v serial_and_parallel_test.v 
+#e33(02Sep2025:12:17:35): source ./xcelium.d/env.d/env.history.02Sep2025_12_17_35
+s33(02Sep2025:12:17:35):  xrun serial_to_parallel.v parallel_to_serial.v serial_and_parallel_test.v -gui -access +rwc 
+#e34(02Sep2025:12:23:57): source ./xcelium.d/env.d/env.history.02Sep2025_12_23_57
+s34(02Sep2025:12:23:57):  xrun serial_to_parallel.v parallel_to_serial.v serial_and_parallel_test.v -gui -access +rwc "-s " 
+#e35(02Sep2025:12:26:52): source ./xcelium.d/env.d/env.history.02Sep2025_12_26_52
+s35(02Sep2025:12:26:52):  xrun serial_to_parallel.v parallel_to_serial.v serial_and_parallel_test.v -gui -access +rwc -s 
+#e36(02Sep2025:12:29:10): source ./xcelium.d/env.d/env.history.02Sep2025_12_29_10
+s36(02Sep2025:12:29:10):  xrun serial_to_parallel.v parallel_to_serial.v serial_and_parallel_test.v -gui -access +rwc -s 
+#e37(02Sep2025:12:29:31): source ./xcelium.d/env.d/env.history.02Sep2025_12_29_31
+s37(02Sep2025:12:29:31):  xrun serial_to_parallel.v parallel_to_serial.v serial_and_parallel_test.v -gui -access +rwc 
+#e38(02Sep2025:12:30:33): source ./xcelium.d/env.d/env.history.02Sep2025_12_30_33
+s38(02Sep2025:12:30:33):  xrun serial_to_parallel.v parallel_to_serial.v serial_and_parallel_test.v -gui -access +rwc "-s " 
+#e39(02Sep2025:12:40:14): source ./xcelium.d/env.d/env.history.02Sep2025_12_40_14
+s39(02Sep2025:12:40:14):  xrun serial_to_parallel.v parallel_to_serial.v serial_and_parallel_test.v -gui -access +rwc -s 
+#e40(02Sep2025:12:41:17): source ./xcelium.d/env.d/env.history.02Sep2025_12_41_17
+s40(02Sep2025:12:41:17):  xrun serial_to_parallel.v parallel_to_serial.v serial_and_parallel_test.v -gui -access +rwc -s 
+#e41(02Sep2025:12:43:24): source ./xcelium.d/env.d/env.history.02Sep2025_12_43_24
+s41(02Sep2025:12:43:24):  xrun serial_to_parallel.v parallel_to_serial.v serial_and_parallel_test.v 
+#e42(02Sep2025:12:44:51): source ./xcelium.d/env.d/env.history.02Sep2025_12_44_51
+s42(02Sep2025:12:44:51):  xrun serial_to_parallel.v parallel_to_serial.v serial_and_parallel_test.v 
+#e43(02Sep2025:12:45:21): source ./xcelium.d/env.d/env.history.02Sep2025_12_45_21
+s43(02Sep2025:12:45:21):  xrun serial_to_parallel.v parallel_to_serial.v serial_and_parallel_test.v 
+#e44(02Sep2025:12:45:47): source ./xcelium.d/env.d/env.history.02Sep2025_12_45_47
+s44(02Sep2025:12:45:47):  xrun serial_to_parallel.v parallel_to_serial.v serial_and_parallel_test.v 
+#e45(02Sep2025:12:46:05): source ./xcelium.d/env.d/env.history.02Sep2025_12_46_05
+s45(02Sep2025:12:46:05):  xrun serial_to_parallel.v parallel_to_serial.v serial_and_parallel_test.v 
+#e46(02Sep2025:12:47:13): source ./xcelium.d/env.d/env.history.02Sep2025_12_47_13
+s46(02Sep2025:12:47:13):  xrun serial_to_parallel.v parallel_to_serial.v serial_and_parallel_test.v -gui -access +rwc 
+#e47(02Sep2025:12:50:56): source ./xcelium.d/env.d/env.history.02Sep2025_12_50_56
+s47(02Sep2025:12:50:56):  xrun serial_to_parallel.v parallel_to_serial.v serial_and_parallel_test.v -gui -access +rwc "-s " 
+#e48(02Sep2025:12:51:17): source ./xcelium.d/env.d/env.history.02Sep2025_12_51_17
+s48(02Sep2025:12:51:17):  xrun serial_to_parallel.v parallel_to_serial.v serial_and_parallel_test.v -gui -access +rwc -s 
+#e49(02Sep2025:12:52:50): source ./xcelium.d/env.d/env.history.02Sep2025_12_52_50
+s49(02Sep2025:12:52:50):  xrun serial_to_parallel.v parallel_to_serial.v serial_and_parallel_test.v -gui -access +rwc -s 
+#e50(02Sep2025:14:03:30): source ./xcelium.d/env.d/env.history.02Sep2025_14_03_30
+s50(02Sep2025:14:03:30):  xrun serial_to_parallel.v parallel_to_serial.v serial_and_parallel_test.v -gui -access +rwc -s 
+#e51(02Sep2025:14:03:57): source ./xcelium.d/env.d/env.history.02Sep2025_14_03_57
+s51(02Sep2025:14:03:57):  xrun serial_to_parallel.v parallel_to_serial.v serial_and_parallel_test.v -gui -access +rwc -s 
+#e52(02Sep2025:14:07:34): source ./xcelium.d/env.d/env.history.02Sep2025_14_07_34
+s52(02Sep2025:14:07:34):  xrun serial_to_parallel.v parallel_to_serial.v serial_and_parallel_test.v 
+#e53(02Sep2025:14:14:42): source ./xcelium.d/env.d/env.history.02Sep2025_14_14_42
+s53(02Sep2025:14:14:42):  xrun serial_to_parallel.v parallel_to_serial.v serial_and_parallel_test.v -gui -access +rwc -s 
+#e54(02Sep2025:14:16:00): source ./xcelium.d/env.d/env.history.02Sep2025_14_16_00
+s54(02Sep2025:14:16:00):  xrun serial_to_parallel.v parallel_to_serial.v serial_and_parallel_test.v -gui -access +rwc -s 
+#e55(02Sep2025:14:17:50): source ./xcelium.d/env.d/env.history.02Sep2025_14_17_50
+s55(02Sep2025:14:17:50):  xrun serial_to_parallel.v parallel_to_serial.v serial_and_parallel_test.v 
+#e56(02Sep2025:14:20:03): source ./xcelium.d/env.d/env.history.02Sep2025_14_20_03
+s56(02Sep2025:14:20:03):  xrun serial_to_parallel.v parallel_to_serial.v serial_and_parallel_test.v -gui -access +rwc -s 
+#e57(02Sep2025:14:21:51): source ./xcelium.d/env.d/env.history.02Sep2025_14_21_51
+s57(02Sep2025:14:21:51):  xrun serial_to_parallel.v parallel_to_serial.v serial_and_parallel_test.v -gui -access +rwc -s 
+#e58(02Sep2025:14:23:30): source ./xcelium.d/env.d/env.history.02Sep2025_14_23_30
+s58(02Sep2025:14:23:30):  xrun serial_to_parallel.v parallel_to_serial.v serial_and_parallel_test.v -gui -access +rwc -s 
+#e59(02Sep2025:14:25:36): source ./xcelium.d/env.d/env.history.02Sep2025_14_25_36
+s59(02Sep2025:14:25:36):  xrun serial_to_parallel.v parallel_to_serial.v serial_and_parallel_test.v 
+#e60(02Sep2025:14:27:41): source ./xcelium.d/env.d/env.history.02Sep2025_14_27_41
+s60(02Sep2025:14:27:41):  xrun serial_to_parallel.v parallel_to_serial.v serial_and_parallel_test.v -gui -access +rwc -s 
+#e61(02Sep2025:14:28:00): source ./xcelium.d/env.d/env.history.02Sep2025_14_28_00
+s61(02Sep2025:14:28:00):  xrun serial_to_parallel.v parallel_to_serial.v serial_and_parallel_test.v 
+#e62(02Sep2025:14:36:56): source ./xcelium.d/env.d/env.history.02Sep2025_14_36_56
+s62(02Sep2025:14:36:56):  xrun serial_to_parallel.v parallel_to_serial.v serial_and_parallel_test.v 
+#e63(02Sep2025:14:38:18): source ./xcelium.d/env.d/env.history.02Sep2025_14_38_18
+s63(02Sep2025:14:38:18):  xrun serial_to_parallel.v parallel_to_serial.v serial_and_parallel_test.v -gui -access +rwc 
+#e64(02Sep2025:17:21:05): source ./xcelium.d/env.d/env.history.02Sep2025_17_21_05
+s64(02Sep2025:17:21:05):  xrun serial_to_parallel.v parallel_to_serial.v serial_and_parallel_test.v -gui -access +rwc "-s " 
+#e65(02Sep2025:17:25:44): source ./xcelium.d/env.d/env.history.02Sep2025_17_25_44
+s65(02Sep2025:17:25:44):  xrun serial_to_parallel.v parallel_to_serial.v serial_and_parallel_test.v -gui -access +rwc -s 
+#e66(02Sep2025:17:26:01): source ./xcelium.d/env.d/env.history.02Sep2025_17_26_01
+s66(02Sep2025:17:26:01):  xrun serial_to_parallel.v parallel_to_serial.v serial_and_parallel_test.v -gui -access +rwc -s 
+#e67(02Sep2025:17:26:43): source ./xcelium.d/env.d/env.history.02Sep2025_17_26_43
+s67(02Sep2025:17:26:43):  xrun serial_to_parallel.v parallel_to_serial.v serial_and_parallel_test.v -gui -access +rwc -s 
+#e68(02Sep2025:17:29:40): source ./xcelium.d/env.d/env.history.02Sep2025_17_29_40
+s68(02Sep2025:17:29:40):  xrun serial_to_parallel.v parallel_to_serial.v serial_and_parallel_test.v 
+#e69(02Sep2025:17:29:51): source ./xcelium.d/env.d/env.history.02Sep2025_17_29_51
+s69(02Sep2025:17:29:51):  xrun serial_to_parallel.v parallel_to_serial.v serial_and_parallel_test.v -gui -access +rwc -s 
+#e70(02Sep2025:17:30:40): source ./xcelium.d/env.d/env.history.02Sep2025_17_30_40
+s70(02Sep2025:17:30:40):  xrun serial_to_parallel.v parallel_to_serial.v serial_and_parallel_test.v -gui -access +rwc -s 
+#e71(02Sep2025:17:31:17): source ./xcelium.d/env.d/env.history.02Sep2025_17_31_17
+s71(02Sep2025:17:31:17):  xrun serial_to_parallel.v parallel_to_serial.v serial_and_parallel_test.v -gui -access +rwc -s 
+#e72(02Sep2025:17:56:34): source ./xcelium.d/env.d/env.history.02Sep2025_17_56_34
+s72(02Sep2025:17:56:34):  xrun serial_to_parallel.v parallel_to_serial.v serial_and_parallel_test.v -gui -access +rwc 
+#e73(02Sep2025:19:19:57): source ./xcelium.d/env.d/env.history.02Sep2025_19_19_57
+s73(02Sep2025:19:19:57):  xrun serial_to_parallel.v parallel_to_serial.v serial_and_parallel_test.v -gui -access +rwc 
+#e74(03Sep2025:07:23:48): source ./xcelium.d/env.d/env.history.03Sep2025_07_23_48
+s74(03Sep2025:07:23:48):  xrun parallel_to_serial.v serial_to_parallel.v serial_and_parallel_test.v 
+#e75(03Sep2025:07:27:59): source ./xcelium.d/env.d/env.history.03Sep2025_07_27_59
+s75(03Sep2025:07:27:59):  xrun serial_to_parallel.v parallel_to_serial.v serial_and_parallel_test.v -gui -access +rwc 
+#e76(03Sep2025:07:37:15): source ./xcelium.d/env.d/env.history.03Sep2025_07_37_15
+s76(03Sep2025:07:37:15):  xrun serial_to_parallel.v parallel_to_serial.v serial_and_parallel_test.v -gui -access +rwc 
+#e77(03Sep2025:07:37:54): source ./xcelium.d/env.d/env.history.03Sep2025_07_37_54
+s77(03Sep2025:07:37:54):  xrun serial_to_parallel.v parallel_to_serial.v serial_and_parallel_test.v -gui -access +rwc "-s " 
+#e78(03Sep2025:07:38:16): source ./xcelium.d/env.d/env.history.03Sep2025_07_38_16
+s78(03Sep2025:07:38:16):  xrun parallel_to_serial.v serial_to_parallel.v serial_and_parallel_test.v 
+#e79(03Sep2025:08:17:49): source ./xcelium.d/env.d/env.history.03Sep2025_08_17_49
+s79(03Sep2025:08:17:49):  xrun serial_to_parallel.v parallel_to_serial.v serial_and_parallel_test.v -gui -access +rwc -s 
+#e80(03Sep2025:08:18:15): source ./xcelium.d/env.d/env.history.03Sep2025_08_18_15
+s80(03Sep2025:08:18:15):  xrun serial_to_parallel.v parallel_to_serial.v serial_and_parallel_test.v -gui -access +rwc -s 
+#e81(03Sep2025:08:21:20): source ./xcelium.d/env.d/env.history.03Sep2025_08_21_20
+s81(03Sep2025:08:21:20):  xrun serial_to_parallel.v parallel_to_serial.v serial_and_parallel_test.v -gui -access +rwc -s 
+#e82(03Sep2025:08:21:45): source ./xcelium.d/env.d/env.history.03Sep2025_08_21_45
+s82(03Sep2025:08:21:45):  xrun serial_to_parallel.v parallel_to_serial.v serial_and_parallel_test.v -gui -access +rwc -s 
+#e83(03Sep2025:08:21:59): source ./xcelium.d/env.d/env.history.03Sep2025_08_21_59
+s83(03Sep2025:08:21:59):  xrun serial_to_parallel.v parallel_to_serial.v serial_and_parallel_test.v -gui -access +rwc -s 
+#e84(03Sep2025:08:25:13): source ./xcelium.d/env.d/env.history.03Sep2025_08_25_13
+s84(03Sep2025:08:25:13):  xrun serial_to_parallel.v parallel_to_serial.v serial_and_parallel_test.v -gui -access +rwc -s 
+#e85(03Sep2025:08:35:10): source ./xcelium.d/env.d/env.history.03Sep2025_08_35_10
+s85(03Sep2025:08:35:10):  xrun parallel_to_serial.v serial_to_parallel.v serial_and_parallel_test.v 
+#e86(03Sep2025:08:48:40): source ./xcelium.d/env.d/env.history.03Sep2025_08_48_40
+s86(03Sep2025:08:48:40):  xrun serial_to_parallel.v parallel_to_serial.v serial_and_parallel_test.v -gui -access +rwc -s 
+#e87(03Sep2025:08:54:16): source ./xcelium.d/env.d/env.history.03Sep2025_08_54_16
+s87(03Sep2025:08:54:16):  xrun serial_to_parallel.v parallel_to_serial.v serial_and_parallel_test.v -gui -access +rwc -s 
+#e88(03Sep2025:08:54:29): source ./xcelium.d/env.d/env.history.03Sep2025_08_54_29
+s88(03Sep2025:08:54:29):  xrun serial_to_parallel.v parallel_to_serial.v serial_and_parallel_test.v -gui -access +rwc -s 
+#e89(03Sep2025:08:55:04): source ./xcelium.d/env.d/env.history.03Sep2025_08_55_04
+s89(03Sep2025:08:55:04):  xrun serial_to_parallel.v parallel_to_serial.v serial_and_parallel_test.v -gui -access +rwc -s 
+#e90(03Sep2025:08:55:22): source ./xcelium.d/env.d/env.history.03Sep2025_08_55_22
+s90(03Sep2025:08:55:22):  xrun serial_to_parallel.v parallel_to_serial.v serial_and_parallel_test.v -gui -access +rwc -s 
+#e91(03Sep2025:09:00:33): source ./xcelium.d/env.d/env.history.03Sep2025_09_00_33
+s91(03Sep2025:09:00:33):  xrun parallel_to_serial.v serial_to_parallel.v serial_and_parallel_test.v 
+#e92(03Sep2025:09:00:43): source ./xcelium.d/env.d/env.history.03Sep2025_09_00_43
+s92(03Sep2025:09:00:43):  xrun serial_to_parallel.v parallel_to_serial.v serial_and_parallel_test.v -gui -access +rwc -s 
+#e93(03Sep2025:09:04:31): source ./xcelium.d/env.d/env.history.03Sep2025_09_04_31
+s93(03Sep2025:09:04:31):  xrun serial_to_parallel.v parallel_to_serial.v serial_and_parallel_test.v -gui -access +rwc -s 
+#e94(03Sep2025:09:05:20): source ./xcelium.d/env.d/env.history.03Sep2025_09_05_20
+s94(03Sep2025:09:05:20):  xrun serial_to_parallel.v parallel_to_serial.v serial_and_parallel_test.v -gui -access +rwc -s 
+#e95(03Sep2025:09:06:41): source ./xcelium.d/env.d/env.history.03Sep2025_09_06_41
+s95(03Sep2025:09:06:41):  xrun serial_to_parallel.v parallel_to_serial.v serial_and_parallel_test.v -gui -access +rwc -s 
+#e96(03Sep2025:09:07:14): source ./xcelium.d/env.d/env.history.03Sep2025_09_07_14
+s96(03Sep2025:09:07:14):  xrun serial_to_parallel.v parallel_to_serial.v serial_and_parallel_test.v -gui -access +rwc -s 
+#e97(03Sep2025:09:07:38): source ./xcelium.d/env.d/env.history.03Sep2025_09_07_38
+s97(03Sep2025:09:07:38):  xrun serial_to_parallel.v parallel_to_serial.v serial_and_parallel_test.v -gui -access +rwc -s 
+#e98(03Sep2025:09:07:58): source ./xcelium.d/env.d/env.history.03Sep2025_09_07_58
+s98(03Sep2025:09:07:58):  xrun serial_to_parallel.v parallel_to_serial.v serial_and_parallel_test.v -gui -access +rwc -s 
+#e99(03Sep2025:09:08:15): source ./xcelium.d/env.d/env.history.03Sep2025_09_08_15
+s99(03Sep2025:09:08:15):  xrun serial_to_parallel.v parallel_to_serial.v serial_and_parallel_test.v -gui -access +rwc -s 
+#e100(03Sep2025:09:08:56): source ./xcelium.d/env.d/env.history.03Sep2025_09_08_56
+s100(03Sep2025:09:08:56):  xrun serial_to_parallel.v parallel_to_serial.v serial_and_parallel_test.v -gui -access +rwc -s 
+#e101(03Sep2025:09:09:15): source ./xcelium.d/env.d/env.history.03Sep2025_09_09_15
+s101(03Sep2025:09:09:15):  xrun serial_to_parallel.v parallel_to_serial.v serial_and_parallel_test.v -gui -access +rwc 
+#e102(03Sep2025:09:09:59): source ./xcelium.d/env.d/env.history.03Sep2025_09_09_59
+s102(03Sep2025:09:09:59):  xrun serial_to_parallel.v parallel_to_serial.v serial_and_parallel_test.v -gui -access +rwc "-s " 
+#e103(03Sep2025:09:18:17): source ./xcelium.d/env.d/env.history.03Sep2025_09_18_17
+s103(03Sep2025:09:18:17):  xrun serial_to_parallel.v parallel_to_serial.v serial_and_parallel_test.v -gui -access +rwc -s 
+#e104(03Sep2025:09:18:56): source ./xcelium.d/env.d/env.history.03Sep2025_09_18_56
+s104(03Sep2025:09:18:56):  xrun serial_to_parallel.v parallel_to_serial.v serial_and_parallel_test.v -gui -access +rwc 
+#e105(03Sep2025:09:19:04): source ./xcelium.d/env.d/env.history.03Sep2025_09_19_04
+s105(03Sep2025:09:19:04):  xrun serial_to_parallel.v parallel_to_serial.v serial_and_parallel_test.v -gui -access +rwc "-s " 
+#e106(03Sep2025:09:31:13): source ./xcelium.d/env.d/env.history.03Sep2025_09_31_13
+s106(03Sep2025:09:31:13):  xrun serial_to_parallel.v parallel_to_serial.v serial_and_parallel_test.v -gui -access +rwc -s 
+#e107(03Sep2025:09:34:48): source ./xcelium.d/env.d/env.history.03Sep2025_09_34_48
+s107(03Sep2025:09:34:48):  xrun serial_to_parallel.v parallel_to_serial.v serial_and_parallel_test.v -gui -access +rwc 
+#e108(03Sep2025:09:38:28): source ./xcelium.d/env.d/env.history.03Sep2025_09_38_28
+s108(03Sep2025:09:38:28):  xrun parallel_to_serial.v serial_to_parallel.v serial_and_parallel_test.v 
+#e109(03Sep2025:09:39:38): source ./xcelium.d/env.d/env.history.03Sep2025_09_39_38
+s109(03Sep2025:09:39:38):  xrun serial_to_parallel.v parallel_to_serial.v serial_and_parallel_test.v -gui -access +rwc "-s " 
+#e110(03Sep2025:09:40:21): source ./xcelium.d/env.d/env.history.03Sep2025_09_40_21
+s110(03Sep2025:09:40:21):  xrun parallel_to_serial.v serial_to_parallel.v serial_and_parallel_test.v 
+#e111(03Sep2025:09:40:27): source ./xcelium.d/env.d/env.history.03Sep2025_09_40_27
+s111(03Sep2025:09:40:27):  xrun serial_to_parallel.v parallel_to_serial.v serial_and_parallel_test.v -gui -access +rwc -s 
+#e112(03Sep2025:09:41:30): source ./xcelium.d/env.d/env.history.03Sep2025_09_41_30
+s112(03Sep2025:09:41:30):  xrun serial_to_parallel.v parallel_to_serial.v serial_and_parallel_test.v -gui -access +rwc -s 
+#e113(03Sep2025:09:41:35): source ./xcelium.d/env.d/env.history.03Sep2025_09_41_35
+s113(03Sep2025:09:41:35):  xrun parallel_to_serial.v serial_to_parallel.v serial_and_parallel_test.v 
+#e114(03Sep2025:09:41:43): source ./xcelium.d/env.d/env.history.03Sep2025_09_41_43
+s114(03Sep2025:09:41:43):  xrun serial_to_parallel.v parallel_to_serial.v serial_and_parallel_test.v -gui -access +rwc -s 
+#e115(03Sep2025:09:44:59): source ./xcelium.d/env.d/env.history.03Sep2025_09_44_59
+s115(03Sep2025:09:44:59):  xrun serial_to_parallel.v parallel_to_serial.v serial_and_parallel_test.v -gui -access +rwc -s 
+#e116(03Sep2025:09:45:34): source ./xcelium.d/env.d/env.history.03Sep2025_09_45_34
+s116(03Sep2025:09:45:34):  xrun serial_to_parallel.v parallel_to_serial.v serial_and_parallel_test.v -gui -access +rwc 
+#e117(03Sep2025:09:46:04): source ./xcelium.d/env.d/env.history.03Sep2025_09_46_04
+s117(03Sep2025:09:46:04):  xrun parallel_to_serial.v serial_to_parallel.v serial_and_parallel_test.v 
+#e118(03Sep2025:09:46:10): source ./xcelium.d/env.d/env.history.03Sep2025_09_46_10
+s118(03Sep2025:09:46:10):  xrun serial_to_parallel.v parallel_to_serial.v serial_and_parallel_test.v -gui -access +rwc "-s " 
+#e119(03Sep2025:09:55:14): source ./xcelium.d/env.d/env.history.03Sep2025_09_55_14
+s119(03Sep2025:09:55:14):  xrun serial_to_parallel.v parallel_to_serial.v serial_and_parallel_test.v -gui -access +rwc -s 
+#e120(03Sep2025:09:56:11): source ./xcelium.d/env.d/env.history.03Sep2025_09_56_11
+s120(03Sep2025:09:56:11):  xrun serial_to_parallel.v parallel_to_serial.v serial_and_parallel_test.v -gui -access +rwc -s 
+#e121(03Sep2025:09:59:03): source ./xcelium.d/env.d/env.history.03Sep2025_09_59_03
+s121(03Sep2025:09:59:03):  xrun parallel_to_serial.v serial_to_parallel.v serial_and_parallel_test.v 
+#e122(03Sep2025:09:59:08): source ./xcelium.d/env.d/env.history.03Sep2025_09_59_08
+s122(03Sep2025:09:59:08):  xrun serial_to_parallel.v parallel_to_serial.v serial_and_parallel_test.v -gui -access +rwc -s 
+#e123(03Sep2025:10:04:33): source ./xcelium.d/env.d/env.history.03Sep2025_10_04_33
+s123(03Sep2025:10:04:33):  xrun serial_to_parallel.v parallel_to_serial.v serial_and_parallel_test.v -gui -access +rwc -s 
+#e124(03Sep2025:10:05:08): source ./xcelium.d/env.d/env.history.03Sep2025_10_05_08
+s124(03Sep2025:10:05:08):  xrun serial_to_parallel.v parallel_to_serial.v serial_and_parallel_test.v -gui -access +rwc 
+#e125(03Sep2025:10:13:55): source ./xcelium.d/env.d/env.history.03Sep2025_10_13_55
+s125(03Sep2025:10:13:55):  xrun parallel_to_serial.v serial_to_parallel.v serial_and_parallel_test.v 
+#e126(03Sep2025:10:13:58): source ./xcelium.d/env.d/env.history.03Sep2025_10_13_58
+s126(03Sep2025:10:13:58):  xrun serial_to_parallel.v parallel_to_serial.v serial_and_parallel_test.v -gui -access +rwc "-s " 
+#e127(03Sep2025:10:19:35): source ./xcelium.d/env.d/env.history.03Sep2025_10_19_35
+s127(03Sep2025:10:19:35):  xrun parallel_to_serial.v serial_to_parallel.v serial_and_parallel_test.v 
+#e128(03Sep2025:10:19:42): source ./xcelium.d/env.d/env.history.03Sep2025_10_19_42
+s128(03Sep2025:10:19:42):  xrun serial_to_parallel.v parallel_to_serial.v serial_and_parallel_test.v -gui -access +rwc -s 
+#e129(03Sep2025:10:20:35): source ./xcelium.d/env.d/env.history.03Sep2025_10_20_35
+s129(03Sep2025:10:20:35):  xrun parallel_to_serial.v serial_to_parallel.v serial_and_parallel_test.v 
+#e130(03Sep2025:10:20:40): source ./xcelium.d/env.d/env.history.03Sep2025_10_20_40
+s130(03Sep2025:10:20:40):  xrun serial_to_parallel.v parallel_to_serial.v serial_and_parallel_test.v -gui -access +rwc -s 
+#e131(03Sep2025:10:35:52): source ./xcelium.d/env.d/env.history.03Sep2025_10_35_52
+s131(03Sep2025:10:35:52):  xrun parallel_to_serial.v serial_to_parallel.v serial_and_parallel_test.v 
+#e132(03Sep2025:10:35:58): source ./xcelium.d/env.d/env.history.03Sep2025_10_35_58
+s132(03Sep2025:10:35:58):  xrun serial_to_parallel.v parallel_to_serial.v serial_and_parallel_test.v -gui -access +rwc -s 
+#e133(03Sep2025:10:36:37): source ./xcelium.d/env.d/env.history.03Sep2025_10_36_37
+s133(03Sep2025:10:36:37):  xrun serial_to_parallel.v parallel_to_serial.v serial_and_parallel_test.v -gui -access +rwc -s 
+#e134(03Sep2025:10:37:35): source ./xcelium.d/env.d/env.history.03Sep2025_10_37_35
+s134(03Sep2025:10:37:35):  xrun parallel_to_serial.v serial_to_parallel.v serial_and_parallel_test.v 
+#e135(03Sep2025:10:38:15): source ./xcelium.d/env.d/env.history.03Sep2025_10_38_15
+s135(03Sep2025:10:38:15):  xrun parallel_to_serial.v serial_to_parallel.v serial_and_parallel_test.v 
+#e136(03Sep2025:10:43:58): source ./xcelium.d/env.d/env.history.03Sep2025_10_43_58
+s136(03Sep2025:10:43:58):  xrun parallel_to_serial.v serial_to_parallel.v serial_and_parallel_test.v 
+#e137(03Sep2025:10:44:19): source ./xcelium.d/env.d/env.history.03Sep2025_10_44_19
+s137(03Sep2025:10:44:19):  xrun parallel_to_serial.v serial_to_parallel.v serial_and_parallel_test.v 
+#e138(03Sep2025:10:45:20): source ./xcelium.d/env.d/env.history.03Sep2025_10_45_20
+s138(03Sep2025:10:45:20):  xrun parallel_to_serial.v serial_to_parallel.v serial_and_parallel_test.v 
+#e139(03Sep2025:10:45:26): source ./xcelium.d/env.d/env.history.03Sep2025_10_45_26
+s139(03Sep2025:10:45:26):  xrun serial_to_parallel.v parallel_to_serial.v serial_and_parallel_test.v -gui -access +rwc -s 
+#e140(03Sep2025:10:46:40): source ./xcelium.d/env.d/env.history.03Sep2025_10_46_40
+s140(03Sep2025:10:46:40):  xrun parallel_to_serial.v serial_to_parallel.v serial_and_parallel_test.v 
+#e141(03Sep2025:10:47:23): source ./xcelium.d/env.d/env.history.03Sep2025_10_47_23
+s141(03Sep2025:10:47:23):  xrun parallel_to_serial.v serial_to_parallel.v serial_and_parallel_test.v 
+#e142(03Sep2025:10:48:24): source ./xcelium.d/env.d/env.history.03Sep2025_10_48_24
+s142(03Sep2025:10:48:24):  xrun parallel_to_serial.v serial_to_parallel.v serial_and_parallel_test.v 
+#e143(03Sep2025:10:53:11): source ./xcelium.d/env.d/env.history.03Sep2025_10_53_11
+s143(03Sep2025:10:53:11):  xrun parallel_to_serial.v serial_to_parallel.v serial_and_parallel_test.v 
+#e144(03Sep2025:10:53:27): source ./xcelium.d/env.d/env.history.03Sep2025_10_53_27
+s144(03Sep2025:10:53:27):  xrun parallel_to_serial.v serial_to_parallel.v serial_and_parallel_test.v 
+#e145(03Sep2025:10:56:04): source ./xcelium.d/env.d/env.history.03Sep2025_10_56_04
+s145(03Sep2025:10:56:04):  xrun parallel_to_serial.v serial_to_parallel.v serial_and_parallel_test.v 
+#e146(03Sep2025:11:01:31): source ./xcelium.d/env.d/env.history.03Sep2025_11_01_31
+s146(03Sep2025:11:01:31):  xrun parallel_to_serial.v serial_to_parallel.v serial_and_parallel_test.v 
+#e147(03Sep2025:11:01:41): source ./xcelium.d/env.d/env.history.03Sep2025_11_01_41
+s147(03Sep2025:11:01:41):  xrun serial_to_parallel.v parallel_to_serial.v serial_and_parallel_test.v -gui -access +rwc -s 
+#e148(03Sep2025:11:03:21): source ./xcelium.d/env.d/env.history.03Sep2025_11_03_21
+s148(03Sep2025:11:03:21):  xrun serial_to_parallel.v parallel_to_serial.v serial_and_parallel_test.v -gui -access +rwc 
+#e149(03Sep2025:11:05:24): source ./xcelium.d/env.d/env.history.03Sep2025_11_05_24
+s149(03Sep2025:11:05:24):  xrun serial_to_parallel.v parallel_to_serial.v serial_and_parallel_test.v -gui -access +rwc 
+#e150(03Sep2025:11:05:40): source ./xcelium.d/env.d/env.history.03Sep2025_11_05_40
+s150(03Sep2025:11:05:40):  xrun parallel_to_serial.v serial_to_parallel.v serial_and_parallel_test.v 
+#e151(03Sep2025:11:05:46): source ./xcelium.d/env.d/env.history.03Sep2025_11_05_46
+s151(03Sep2025:11:05:46):  xrun serial_to_parallel.v parallel_to_serial.v serial_and_parallel_test.v -gui -access +rwc "-s " 
+#e152(03Sep2025:11:07:08): source ./xcelium.d/env.d/env.history.03Sep2025_11_07_08
+s152(03Sep2025:11:07:08):  xrun parallel_to_serial.v serial_to_parallel.v serial_and_parallel_test.v 
+#e153(03Sep2025:11:07:09): source ./xcelium.d/env.d/env.history.03Sep2025_11_07_09
+s153(03Sep2025:11:07:09):  xrun serial_to_parallel.v parallel_to_serial.v serial_and_parallel_test.v -gui -access +rwc -s 
+#e154(03Sep2025:11:11:44): source ./xcelium.d/env.d/env.history.03Sep2025_11_11_44
+s154(03Sep2025:11:11:44):  xrun serial_to_parallel.v parallel_to_serial.v serial_and_parallel_test.v -gui -access +rwc -s 
+#e155(03Sep2025:11:13:39): source ./xcelium.d/env.d/env.history.03Sep2025_11_13_39
+s155(03Sep2025:11:13:39):  xrun serial_to_parallel.v parallel_to_serial.v serial_and_parallel_test.v -gui -access +rwc -s 
+#e156(03Sep2025:11:15:20): source ./xcelium.d/env.d/env.history.03Sep2025_11_15_20
+s156(03Sep2025:11:15:20):  xrun serial_to_parallel.v parallel_to_serial.v serial_and_parallel_test.v -gui -access +rwc -s 
+#e157(03Sep2025:11:16:15): source ./xcelium.d/env.d/env.history.03Sep2025_11_16_15
+s157(03Sep2025:11:16:15):  xrun serial_to_parallel.v parallel_to_serial.v serial_and_parallel_test.v -gui -access +rwc -s 
+#e158(03Sep2025:11:16:48): source ./xcelium.d/env.d/env.history.03Sep2025_11_16_48
+s158(03Sep2025:11:16:48):  xrun serial_to_parallel.v parallel_to_serial.v serial_and_parallel_test.v -gui -access +rwc -s 
+#e159(03Sep2025:11:17:10): source ./xcelium.d/env.d/env.history.03Sep2025_11_17_10
+s159(03Sep2025:11:17:10):  xrun serial_to_parallel.v parallel_to_serial.v serial_and_parallel_test.v -gui -access +rwc 
+#e160(03Sep2025:11:17:50): source ./xcelium.d/env.d/env.history.03Sep2025_11_17_50
+s160(03Sep2025:11:17:50):  xrun serial_to_parallel.v parallel_to_serial.v serial_and_parallel_test.v -gui -access +rwc "-s " 
+#e161(03Sep2025:11:18:30): source ./xcelium.d/env.d/env.history.03Sep2025_11_18_30
+s161(03Sep2025:11:18:30):  xrun serial_to_parallel.v parallel_to_serial.v serial_and_parallel_test.v -gui -access +rwc -s 
+#e162(03Sep2025:12:27:55): source ./xcelium.d/env.d/env.history.03Sep2025_12_27_55
+s162(03Sep2025:12:27:55):  xrun serial_to_parallel.v parallel_to_serial.v serial_and_parallel_test.v -gui -access +rwc -s 
+#e163(03Sep2025:12:29:16): source ./xcelium.d/env.d/env.history.03Sep2025_12_29_16
+s163(03Sep2025:12:29:16):  xrun serial_to_parallel.v parallel_to_serial.v serial_and_parallel_test.v -gui -access +rwc -s 
+#e164(03Sep2025:12:29:49): source ./xcelium.d/env.d/env.history.03Sep2025_12_29_49
+s164(03Sep2025:12:29:49):  xrun serial_to_parallel.v parallel_to_serial.v serial_and_parallel_test.v -gui -access +rwc -s 
+#e165(03Sep2025:12:30:15): source ./xcelium.d/env.d/env.history.03Sep2025_12_30_15
+s165(03Sep2025:12:30:15):  xrun serial_to_parallel.v parallel_to_serial.v serial_and_parallel_test.v -gui -access +rwc -s 
+#e166(03Sep2025:12:30:25): source ./xcelium.d/env.d/env.history.03Sep2025_12_30_25
+s166(03Sep2025:12:30:25):  xrun serial_to_parallel.v parallel_to_serial.v serial_and_parallel_test.v -gui -access +rwc -s 
+#e167(03Sep2025:12:30:43): source ./xcelium.d/env.d/env.history.03Sep2025_12_30_43
+s167(03Sep2025:12:30:43):  xrun parallel_to_serial.v serial_to_parallel.v serial_and_parallel_test.v 
+#e168(03Sep2025:12:30:52): source ./xcelium.d/env.d/env.history.03Sep2025_12_30_52
+s168(03Sep2025:12:30:52):  xrun serial_to_parallel.v parallel_to_serial.v serial_and_parallel_test.v -gui -access +rwc -s 
+#e169(03Sep2025:12:31:26): source ./xcelium.d/env.d/env.history.03Sep2025_12_31_26
+s169(03Sep2025:12:31:26):  xrun parallel_to_serial.v serial_to_parallel.v serial_and_parallel_test.v 
+#e170(03Sep2025:12:31:32): source ./xcelium.d/env.d/env.history.03Sep2025_12_31_32
+s170(03Sep2025:12:31:32):  xrun serial_to_parallel.v parallel_to_serial.v serial_and_parallel_test.v -gui -access +rwc -s 
+#e171(03Sep2025:12:45:35): source ./xcelium.d/env.d/env.history.03Sep2025_12_45_35
+s171(03Sep2025:12:45:35):  xrun parallel_to_serial.v serial_to_parallel.v serial_and_parallel_test.v 
+#e172(03Sep2025:12:46:06): source ./xcelium.d/env.d/env.history.03Sep2025_12_46_06
+s172(03Sep2025:12:46:06):  xrun serial_to_parallel.v parallel_to_serial.v serial_and_parallel_test.v -gui -access +rwc -s 
+#e173(03Sep2025:12:48:12): source ./xcelium.d/env.d/env.history.03Sep2025_12_48_12
+s173(03Sep2025:12:48:12):  xrun serial_to_parallel.v parallel_to_serial.v serial_and_parallel_test.v -gui -access +rwc -s 
+#e174(03Sep2025:12:48:28): source ./xcelium.d/env.d/env.history.03Sep2025_12_48_28
+s174(03Sep2025:12:48:28):  xrun parallel_to_serial.v serial_to_parallel.v serial_and_parallel_test.v 
+#e175(03Sep2025:12:48:33): source ./xcelium.d/env.d/env.history.03Sep2025_12_48_33
+s175(03Sep2025:12:48:33):  xrun serial_to_parallel.v parallel_to_serial.v serial_and_parallel_test.v -gui -access +rwc -s 
+#e176(03Sep2025:13:00:59): source ./xcelium.d/env.d/env.history.03Sep2025_13_00_59
+s176(03Sep2025:13:00:59):  xrun serial_to_parallel.v parallel_to_serial.v serial_and_parallel_test.v -gui -access +rwc -s 
+#e177(03Sep2025:13:01:51): source ./xcelium.d/env.d/env.history.03Sep2025_13_01_51
+s177(03Sep2025:13:01:51):  xrun serial_to_parallel.v parallel_to_serial.v serial_and_parallel_test.v -gui -access +rwc -s 
+#e178(03Sep2025:13:03:59): source ./xcelium.d/env.d/env.history.03Sep2025_13_03_59
+s178(03Sep2025:13:03:59):  xrun serial_to_parallel.v parallel_to_serial.v serial_and_parallel_test.v -gui -access +rwc -s 
+#e179(03Sep2025:13:05:31): source ./xcelium.d/env.d/env.history.03Sep2025_13_05_31
+s179(03Sep2025:13:05:31):  xrun serial_to_parallel.v parallel_to_serial.v serial_and_parallel_test.v -gui -access +rwc -s 
+#e180(03Sep2025:13:06:26): source ./xcelium.d/env.d/env.history.03Sep2025_13_06_26
+s180(03Sep2025:13:06:26):  xrun parallel_to_serial.v serial_to_parallel.v serial_and_parallel_test.v 
+#e181(03Sep2025:13:06:32): source ./xcelium.d/env.d/env.history.03Sep2025_13_06_32
+s181(03Sep2025:13:06:32):  xrun serial_to_parallel.v parallel_to_serial.v serial_and_parallel_test.v -gui -access +rwc -s 
+#e182(03Sep2025:13:07:42): source ./xcelium.d/env.d/env.history.03Sep2025_13_07_42
+s182(03Sep2025:13:07:42):  xrun parallel_to_serial.v serial_to_parallel.v serial_and_parallel_test.v 
+#e183(03Sep2025:13:07:51): source ./xcelium.d/env.d/env.history.03Sep2025_13_07_51
+s183(03Sep2025:13:07:51):  xrun serial_to_parallel.v parallel_to_serial.v serial_and_parallel_test.v -gui -access +rwc -s 
+#e184(03Sep2025:13:08:26): source ./xcelium.d/env.d/env.history.03Sep2025_13_08_26
+s184(03Sep2025:13:08:26):  xrun serial_to_parallel.v parallel_to_serial.v serial_and_parallel_test.v -gui -access +rwc -s 
+#e185(03Sep2025:13:08:32): source ./xcelium.d/env.d/env.history.03Sep2025_13_08_32
+s185(03Sep2025:13:08:32):  xrun parallel_to_serial.v serial_to_parallel.v serial_and_parallel_test.v 
+#e186(03Sep2025:13:08:35): source ./xcelium.d/env.d/env.history.03Sep2025_13_08_35
+s186(03Sep2025:13:08:35):  xrun serial_to_parallel.v parallel_to_serial.v serial_and_parallel_test.v -gui -access +rwc -s 
+#e187(03Sep2025:13:09:26): source ./xcelium.d/env.d/env.history.03Sep2025_13_09_26
+s187(03Sep2025:13:09:26):  xrun serial_to_parallel.v parallel_to_serial.v serial_and_parallel_test.v -gui -access +rwc -s 
+#e188(03Sep2025:13:09:36): source ./xcelium.d/env.d/env.history.03Sep2025_13_09_36
+s188(03Sep2025:13:09:36):  xrun parallel_to_serial.v serial_to_parallel.v serial_and_parallel_test.v 
+#e189(03Sep2025:13:09:40): source ./xcelium.d/env.d/env.history.03Sep2025_13_09_40
+s189(03Sep2025:13:09:40):  xrun serial_to_parallel.v parallel_to_serial.v serial_and_parallel_test.v -gui -access +rwc -s 
+#e190(03Sep2025:13:13:23): source ./xcelium.d/env.d/env.history.03Sep2025_13_13_23
+s190(03Sep2025:13:13:23):  xrun parallel_to_serial.v serial_to_parallel.v serial_and_parallel_test.v 
+#e191(03Sep2025:13:13:27): source ./xcelium.d/env.d/env.history.03Sep2025_13_13_27
+s191(03Sep2025:13:13:27):  xrun serial_to_parallel.v parallel_to_serial.v serial_and_parallel_test.v -gui -access +rwc -s 
+#e192(03Sep2025:13:15:04): source ./xcelium.d/env.d/env.history.03Sep2025_13_15_04
+s192(03Sep2025:13:15:04):  xrun serial_to_parallel.v parallel_to_serial.v serial_and_parallel_test.v -gui -access +rwc -s 
+#e193(03Sep2025:13:16:19): source ./xcelium.d/env.d/env.history.03Sep2025_13_16_19
+s193(03Sep2025:13:16:19):  xrun parallel_to_serial.v serial_to_parallel.v serial_and_parallel_test.v 
+#e194(03Sep2025:13:16:23): source ./xcelium.d/env.d/env.history.03Sep2025_13_16_23
+s194(03Sep2025:13:16:23):  xrun serial_to_parallel.v parallel_to_serial.v serial_and_parallel_test.v -gui -access +rwc -s 
+#e195(03Sep2025:13:16:57): source ./xcelium.d/env.d/env.history.03Sep2025_13_16_57
+s195(03Sep2025:13:16:57):  xrun parallel_to_serial.v serial_to_parallel.v serial_and_parallel_test.v 
+#e196(03Sep2025:13:17:03): source ./xcelium.d/env.d/env.history.03Sep2025_13_17_03
+s196(03Sep2025:13:17:03):  xrun serial_to_parallel.v parallel_to_serial.v serial_and_parallel_test.v -gui -access +rwc -s 
+#e197(03Sep2025:13:21:01): source ./xcelium.d/env.d/env.history.03Sep2025_13_21_01
+s197(03Sep2025:13:21:01):  xrun parallel_to_serial.v serial_to_parallel.v serial_and_parallel_test.v 
+#e198(03Sep2025:13:21:07): source ./xcelium.d/env.d/env.history.03Sep2025_13_21_07
+s198(03Sep2025:13:21:07):  xrun serial_to_parallel.v parallel_to_serial.v serial_and_parallel_test.v -gui -access +rwc -s 
+#e199(03Sep2025:13:22:26): source ./xcelium.d/env.d/env.history.03Sep2025_13_22_26
+s199(03Sep2025:13:22:26):  xrun parallel_to_serial.v serial_to_parallel.v serial_and_parallel_test.v 
+#e200(03Sep2025:13:22:30): source ./xcelium.d/env.d/env.history.03Sep2025_13_22_30
+s200(03Sep2025:13:22:30):  xrun serial_to_parallel.v parallel_to_serial.v serial_and_parallel_test.v -gui -access +rwc -s 
+#e201(03Sep2025:13:23:26): source ./xcelium.d/env.d/env.history.03Sep2025_13_23_26
+s201(03Sep2025:13:23:26):  xrun parallel_to_serial.v serial_to_parallel.v serial_and_parallel_test.v 
+#e202(03Sep2025:13:23:32): source ./xcelium.d/env.d/env.history.03Sep2025_13_23_32
+s202(03Sep2025:13:23:32):  xrun serial_to_parallel.v parallel_to_serial.v serial_and_parallel_test.v -gui -access +rwc -s 
+#e203(03Sep2025:13:24:27): source ./xcelium.d/env.d/env.history.03Sep2025_13_24_27
+s203(03Sep2025:13:24:27):  xrun parallel_to_serial.v serial_to_parallel.v serial_and_parallel_test.v 
+#e204(03Sep2025:13:24:33): source ./xcelium.d/env.d/env.history.03Sep2025_13_24_33
+s204(03Sep2025:13:24:33):  xrun serial_to_parallel.v parallel_to_serial.v serial_and_parallel_test.v -gui -access +rwc -s 
+#e205(03Sep2025:13:25:19): source ./xcelium.d/env.d/env.history.03Sep2025_13_25_19
+s205(03Sep2025:13:25:19):  xrun parallel_to_serial.v serial_to_parallel.v serial_and_parallel_test.v 
+#e206(03Sep2025:13:25:24): source ./xcelium.d/env.d/env.history.03Sep2025_13_25_24
+s206(03Sep2025:13:25:24):  xrun serial_to_parallel.v parallel_to_serial.v serial_and_parallel_test.v -gui -access +rwc -s 
+#e207(03Sep2025:13:26:19): source ./xcelium.d/env.d/env.history.03Sep2025_13_26_19
+s207(03Sep2025:13:26:19):  xrun parallel_to_serial.v serial_to_parallel.v serial_and_parallel_test.v 
+#e208(03Sep2025:13:26:24): source ./xcelium.d/env.d/env.history.03Sep2025_13_26_24
+s208(03Sep2025:13:26:24):  xrun serial_to_parallel.v parallel_to_serial.v serial_and_parallel_test.v -gui -access +rwc -s 
+#e209(03Sep2025:13:31:42): source ./xcelium.d/env.d/env.history.03Sep2025_13_31_42
+s209(03Sep2025:13:31:42):  xrun parallel_to_serial.v serial_to_parallel.v serial_and_parallel_test.v 
+#e210(03Sep2025:13:31:47): source ./xcelium.d/env.d/env.history.03Sep2025_13_31_47
+s210(03Sep2025:13:31:47):  xrun serial_to_parallel.v parallel_to_serial.v serial_and_parallel_test.v -gui -access +rwc -s 
+#e211(03Sep2025:13:33:42): source ./xcelium.d/env.d/env.history.03Sep2025_13_33_42
+s211(03Sep2025:13:33:42):  xrun parallel_to_serial.v serial_to_parallel.v serial_and_parallel_test.v 
+#e212(03Sep2025:13:33:48): source ./xcelium.d/env.d/env.history.03Sep2025_13_33_48
+s212(03Sep2025:13:33:48):  xrun serial_to_parallel.v parallel_to_serial.v serial_and_parallel_test.v -gui -access +rwc -s 
+#e213(03Sep2025:13:35:10): source ./xcelium.d/env.d/env.history.03Sep2025_13_35_10
+s213(03Sep2025:13:35:10):  xrun parallel_to_serial.v serial_to_parallel.v serial_and_parallel_test.v 
+#e214(03Sep2025:13:35:18): source ./xcelium.d/env.d/env.history.03Sep2025_13_35_18
+s214(03Sep2025:13:35:18):  xrun serial_to_parallel.v parallel_to_serial.v serial_and_parallel_test.v -gui -access +rwc -s 
+#e215(03Sep2025:13:35:49): source ./xcelium.d/env.d/env.history.03Sep2025_13_35_49
+s215(03Sep2025:13:35:49):  xrun parallel_to_serial.v serial_to_parallel.v serial_and_parallel_test.v 
+#e216(03Sep2025:13:35:59): source ./xcelium.d/env.d/env.history.03Sep2025_13_35_59
+s216(03Sep2025:13:35:59):  xrun serial_to_parallel.v parallel_to_serial.v serial_and_parallel_test.v -gui -access +rwc -s 
+#e217(03Sep2025:13:39:14): source ./xcelium.d/env.d/env.history.03Sep2025_13_39_14
+s217(03Sep2025:13:39:14):  xrun parallel_to_serial.v serial_to_parallel.v serial_and_parallel_test.v 
+#e218(03Sep2025:13:39:19): source ./xcelium.d/env.d/env.history.03Sep2025_13_39_19
+s218(03Sep2025:13:39:19):  xrun serial_to_parallel.v parallel_to_serial.v serial_and_parallel_test.v -gui -access +rwc -s 
+#e219(03Sep2025:13:40:06): source ./xcelium.d/env.d/env.history.03Sep2025_13_40_06
+s219(03Sep2025:13:40:06):  xrun serial_to_parallel.v parallel_to_serial.v serial_and_parallel_test.v -gui -access +rwc -s 
+#e220(03Sep2025:13:47:16): source ./xcelium.d/env.d/env.history.03Sep2025_13_47_16
+s220(03Sep2025:13:47:16):  xrun parallel_to_serial.v serial_to_parallel.v serial_and_parallel_test.v 
+#e221(03Sep2025:13:47:21): source ./xcelium.d/env.d/env.history.03Sep2025_13_47_21
+s221(03Sep2025:13:47:21):  xrun serial_to_parallel.v parallel_to_serial.v serial_and_parallel_test.v -gui -access +rwc -s 
+#e222(03Sep2025:13:48:21): source ./xcelium.d/env.d/env.history.03Sep2025_13_48_21
+s222(03Sep2025:13:48:21):  xrun parallel_to_serial.v serial_to_parallel.v serial_and_parallel_test.v 
+#e223(03Sep2025:13:48:25): source ./xcelium.d/env.d/env.history.03Sep2025_13_48_25
+s223(03Sep2025:13:48:25):  xrun serial_to_parallel.v parallel_to_serial.v serial_and_parallel_test.v -gui -access +rwc -s 
+#e224(03Sep2025:13:51:11): source ./xcelium.d/env.d/env.history.03Sep2025_13_51_11
+s224(03Sep2025:13:51:11):  xrun parallel_to_serial.v serial_to_parallel.v serial_and_parallel_test.v 
+#e225(03Sep2025:13:51:19): source ./xcelium.d/env.d/env.history.03Sep2025_13_51_19
+s225(03Sep2025:13:51:19):  xrun serial_to_parallel.v parallel_to_serial.v serial_and_parallel_test.v -gui -access +rwc -s 
+#e226(03Sep2025:13:57:37): source ./xcelium.d/env.d/env.history.03Sep2025_13_57_37
+s226(03Sep2025:13:57:37):  xrun serial_to_parallel.v parallel_to_serial.v serial_and_parallel_test.v -gui -access +rwc -s 
+#e227(03Sep2025:13:58:13): source ./xcelium.d/env.d/env.history.03Sep2025_13_58_13
+s227(03Sep2025:13:58:13):  xrun parallel_to_serial.v serial_to_parallel.v serial_and_parallel_test.v 
+#e228(03Sep2025:13:58:18): source ./xcelium.d/env.d/env.history.03Sep2025_13_58_18
+s228(03Sep2025:13:58:18):  xrun serial_to_parallel.v parallel_to_serial.v serial_and_parallel_test.v -gui -access +rwc -s 
+#e229(03Sep2025:14:00:38): source ./xcelium.d/env.d/env.history.03Sep2025_14_00_38
+s229(03Sep2025:14:00:38):  xrun parallel_to_serial.v serial_to_parallel.v serial_and_parallel_test.v 
+#e230(03Sep2025:14:00:43): source ./xcelium.d/env.d/env.history.03Sep2025_14_00_43
+s230(03Sep2025:14:00:43):  xrun serial_to_parallel.v parallel_to_serial.v serial_and_parallel_test.v -gui -access +rwc -s 
